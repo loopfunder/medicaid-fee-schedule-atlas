@@ -220,6 +220,23 @@ for(const r of records) writeFileSync('thumbs/'+r.id+'.svg',thumbnail(r));
 function external(url,label){
   return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' <span aria-hidden="true">↗</span></a>';
 }
+// Tables are reviewed alongside their source notes, outside the contributor payload.
+function comparison(r){
+  const file='investigations/'+r.id+'.json';
+  if(!r.investigation || !existsSync(file))return '';
+  const {caption,headers,rows}=json(file);
+  const label=x=>typeof x==='string' && x.trim().length>0;
+  assert(label(caption) && Array.isArray(headers) && headers.length>1 && headers.every(label));
+  assert(Array.isArray(rows) && rows.length && rows.every(row=>Array.isArray(row) &&
+    row.length===headers.length && row.every(label)),'Expected one value per comparison column');
+  const headings=headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('');
+  const body=rows.map(([key,...values])=>{
+    const cells=values.map((v,i)=>'<td data-label="'+esc(headers[i+1])+'">'+esc(v)+'</td>').join('');
+    return '<tr data-comparison-row><th scope="row">'+esc(key)+'</th>'+cells+'</tr>';
+  }).join('');
+  return '<table class="comparison" id="comparison-'+r.id+'"><caption>'+esc(caption)+'</caption>'+
+    '<thead><tr>'+headings+'</tr></thead><tbody>'+body+'</tbody></table>';
+}
 function article(r){
   const units=r.fields.some(field=>field.unit==='hundredths');
   return `<article id="${r.id}" tabindex="-1">
@@ -231,6 +248,7 @@ function article(r){
     <dl>${r.fields.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${format(f)}</dd></div>`).join('')}</dl>
     ${units?'<p class="units">Amounts without a currency sign use the source’s numeric units. Currency is unconfirmed.</p>':''}
     ${r.limit?'<p class="limit">'+esc(r.limit)+'</p>':''}
+    ${comparison(r)}
     <details><summary>How to reproduce this record</summary><p>${esc(r.question)}</p>
     ${r.method!==r.question?'<p>'+esc(r.method)+'</p>':''}
     ${r.evidence?'<p>'+external(r.evidence,'View the evidence file')+'</p>':''}

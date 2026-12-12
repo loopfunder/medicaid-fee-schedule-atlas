@@ -8,6 +8,15 @@ test('source lookup, public findings, precise highlight and provenance are rende
  const result=spawnSync(process.execPath,['tools/reader/build.mjs'],{encoding:'utf8'});
  assert.equal(result.status,0,result.stderr);
  const page=read('index.html');
+ if(existsSync('investigations/d019.json') && existsSync('data/d019/data.json')){
+   const matrix=JSON.parse(read('investigations/d019.json'));
+   assert.ok(page.includes('id="comparison-d019"'));
+   const table=page.split('id="comparison-d019"')[1].split('</table>')[0];
+   assert.equal((table.match(/data-comparison-row/g)||[]).length,matrix.rows.length);
+   assert.ok(table.includes('<caption>'+matrix.caption+'</caption>'));
+   for(const row of matrix.rows)assert.ok(table.includes('scope="row">'+row[0]+'</th>'));
+   assert.ok(page.includes('Full comparison and independent review'));
+ }
  assert.match(page,/id="source-data"/);
  const labels={'medicaid-fee-schedule-atlas':'Above Medicare','inspector-general-recoveries':'Closed recommendations','defense-it-tracker':'Higher cost and delay'};
  if(existsSync('data/d001/data.json')){

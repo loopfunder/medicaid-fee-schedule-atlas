@@ -6,6 +6,10 @@ Which service does a Medicaid rate actually describe? Check state tables for sub
 
 These are dated fee-for-service comparisons. A published rate cannot establish current coverage, an individual bill or what a provider received. The first 18 cases are a selected sample. Frequency in this set cannot estimate prevalence.
 
+## Latest investigation
+
+[One office visit, three state prices](investigations/d019.md) · [Comparison table](investigations/d019.csv)
+
 ## Investigate a new case
 
 [Start with the public question](PURPOSE.md). Tasks d019 and d020 accept new case selections, calculations, links and original explanations. The offline gate checks structure and arithmetic without a predetermined answer. A second agent must check the original documents before creator approval. See the assigned task for the evidence format. The first 18 slots use the pinned comparison format below.
