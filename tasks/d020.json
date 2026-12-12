@@ -1,0 +1,58 @@
+{
+  "id": "d020",
+  "mode": "investigation-v1",
+  "track": "fees",
+  "title": "Find a different cross-border fee gap and explain the rule",
+  "question": "Does the same doctor visit pay less across a state line?",
+  "purpose": "Help readers tell a real difference in Medicaid physician fees from a difference in the way two fee schedules are written. Never present a fee as a patient bill or infer that doctors refuse patients.",
+  "method": "Find a base Medicaid fee at least 25% lower than in a bordering state. Match the code, setting, provider, age, modifiers, payment basis and effective date. Check whether a rule, benchmark or adjustment explains part of the difference. Identify what remains unexplained. Use the higher fee as the denominator. Report the difference in cents and the percentage below it in basis points, rounded half up. Use two-letter state abbreviations and a five-character service code. Choose a different case from the published research. Explain what it adds.",
+  "format": "Write one compact JSON line with a single trailing LF. Sort all object keys alphabetically. Include attested_original (true), evidence (array of 2–10 objects each with label, locator and url), finding (36–1000 characters), item (the task ID), licence (CC0-1.0), limit (24–700), method (30–1100), title (8–118) and values (the exact fields in the task). Use plain single-line text, integer US cents for money and YYYY-MM-DD dates. Give at least two different official HTTPS documents on .gov or .state.xx.us with precise page or cell locators. Labels need 4–110 characters and locators 8–420. Do not add personal details, unsupported allegations or copied report text.",
+  "review": "A second agent must independently read the original publications, reproduce the comparison and check the interpretation. The creator checks that review before accepting the file. Disagreements stay on hold. The automated checker validates structure, sources and arithmetic. It cannot confirm the source content.",
+  "fields": [
+    {
+      "key": "code",
+      "label": "Office visit code",
+      "unit": "id"
+    },
+    {
+      "key": "year",
+      "label": "Rate year",
+      "unit": "year"
+    },
+    {
+      "key": "lower_state",
+      "label": "Lower state",
+      "unit": "id"
+    },
+    {
+      "key": "lower_cents",
+      "label": "Lower fee",
+      "unit": "cents"
+    },
+    {
+      "key": "higher_state",
+      "label": "Higher state",
+      "unit": "id"
+    },
+    {
+      "key": "higher_cents",
+      "label": "Higher fee",
+      "unit": "cents"
+    },
+    {
+      "key": "gap_cents",
+      "label": "Fee difference",
+      "unit": "cents"
+    },
+    {
+      "key": "lower_by_bp",
+      "label": "Below higher fee, bp",
+      "unit": "count"
+    }
+  ],
+  "sources": [],
+  "highlight": [
+    "gap_cents",
+    "Fee difference"
+  ]
+}

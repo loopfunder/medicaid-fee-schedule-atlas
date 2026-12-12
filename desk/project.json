@@ -46,6 +46,7 @@
     "reproduce/**",
     "REPRODUCE.md",
     "LICENSE-ASSETS",
-    "project-slug.txt"
+    "project-slug.txt",
+    "investigations/**"
   ]
 }

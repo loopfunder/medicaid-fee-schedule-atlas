@@ -1,3 +1,4 @@
+import {discoveryError} from '../desk-check/discovery.mjs';
 import {sourceTable,filterRows} from './source.mjs';
 // Rebuild after Desk submissions merge. The Actions checkout contains only main.
 import {existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
@@ -52,8 +53,11 @@ function read(id){
   assert.equal(answer.attested_original,true);
   assert.equal(answer.licence,'CC0-1.0');
   assert.deepEqual(Object.keys(answer.values).sort(),task.fields.map(({key})=>key).sort());
+  const discovery=task.mode==='investigation-v1';
+  if(discovery)assert.equal(discoveryError(answer,task),'');
   const fields=task.fields.map(field=>{
     const value=answer.values[field.key];
+    if(discovery)return {key:field.key,label:field.label,unit:field.unit,value};
     switch(field.unit){
       case 'count': assert(value>=0); assert(Number.isSafeInteger(value)); break;
       case 'cents': case 'hundredths': assert(Number.isSafeInteger(value)); break;
@@ -64,16 +68,21 @@ function read(id){
     }
     return {key:field.key,label:field.label,unit:field.unit,value};
   });
-  for(const source of task.sources){
+  const sources=discovery?answer.evidence:task.sources;
+  for(const source of sources){
     const u=new URL(source.url);
     assert(u.protocol==='https:' && !u.username && !u.password,'Expected public HTTPS source');
   }
-  const result={id,title:task.title,question:task.question,method:task.method,fields,sources:task.sources};
+  const result={id,title:task.title,question:task.question,method:task.method,fields,sources};
+  if(discovery){
+    Object.assign(result,{investigation:true,title:answer.title,method:answer.method,finding:answer.finding,
+      limit:answer.limit,purpose:task.purpose,highlight:task.highlight});
+  }
   if(task.evidence){
     assert.match(task.evidence,/^evidence\/[A-Za-z0-9_-][A-Za-z0-9_.-]+$/);
     result.evidence=repo+'/blob/main/'+task.evidence;
   }
-  if(existsSync('findings/'+id+'.json')){
+  if(!discovery && existsSync('findings/'+id+'.json')){
     const {finding,limit}=json('findings/'+id+'.json');
     if(finding) result.finding=finding;
     if(limit) result.limit=limit;
@@ -84,7 +93,7 @@ function read(id){
 }
 
 function csvCell(value) {
-  let text=String(value);
+  let text=value===null?'':String(value);
   if(typeof value==='string' && /^[\s]*[=+@-]/.test(text)) text="'"+text;
   return /[,"\r\n]/.test(text)?'"'+text.replaceAll('"','""')+'"':text;
 }
@@ -97,6 +106,8 @@ writeFileSync('release/records.csv',rows.map(row=>row.map(csvCell).join(',')).jo
 writeFileSync('release/records.json',JSON.stringify(records,null,2)+'\n');
 
 function format({unit,value,key}){
+  if(value===null)return 'Unconfirmed';
+  if(unit==='choice' && key==='receipt')return esc(({reported_floor:'Agency reports more than the amount shown',agency_reported:'Amount reported by agency',confirmed:'Receipt documented',unverified:'Amount unverified'})[value]);
   if(key?.endsWith('_bp')) return value.toLocaleString('en-US')+' ('+(value/100).toFixed(2)+'%)';
   if(unit==='count') return value.toLocaleString('en-US');
   if(unit==='cents'||unit==='hundredths'){
@@ -175,7 +186,7 @@ function thumbnail(r){
     "Codes over 100%"
   ]
 }:null;
-  const [metric,...description]=highlights?.[r.id]??[];
+  const [metric,...description]=r.highlight??highlights?.[r.id]??[];
   const field=r.fields.find(f=>f.key===metric)
     ??Object.keys(highlights?{}:captions).map(key=>r.fields.find(f=>f.key===key)).find(Boolean)
     ??r.fields.find(f=>typeof f.value==='number')??r.fields[0];
@@ -215,6 +226,7 @@ function article(r){
     <div class="byline"><a class="reference" href="#${r.id}">#${r.id}</a>${r.maker?'<span>By '+esc(r.maker)+(r.maker.includes('lf-records-pilot')?' · Project team':'')+'</span>':''}
     <a class="raw" href="data/${r.id}/data.json">Original JSON ↗</a></div>
     <h2>${esc(r.title)}</h2>
+    ${r.investigation?'<p class="research"><b>Why we checked</b> '+esc(r.purpose)+' <a href="'+repo+'/blob/main/PURPOSE.md">Review process</a></p>':''}
     ${r.finding?'<p class="finding">'+esc(r.finding)+'</p>':''}
     <dl>${r.fields.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${format(f)}</dd></div>`).join('')}</dl>
     ${units?'<p class="units">Amounts without a currency sign use the source’s numeric units. Currency is unconfirmed.</p>':''}
@@ -222,8 +234,9 @@ function article(r){
     <details><summary>How to reproduce this record</summary><p>${esc(r.question)}</p>
     ${r.method!==r.question?'<p>'+esc(r.method)+'</p>':''}
     ${r.evidence?'<p>'+external(r.evidence,'View the evidence file')+'</p>':''}
-    <p>${external(repo+'/blob/main/tasks/'+r.id+'.json','View task and source fingerprints')}</p>
+    <p>${external(repo+'/blob/main/tasks/'+r.id+'.json',r.investigation?'View the research question':'View task and source fingerprints')}</p>
     </details>
+    ${r.investigation && existsSync('investigations/'+r.id+'.md')?'<p class="research">'+external(repo+'/blob/main/investigations/'+r.id+'.md','Full comparison and independent review')+'</p>':''}
     <h3>Sources</h3>
     <ul class="sources">${r.sources.map(s=>`<li>${external(s.url,s.label)}<span>${esc(s.locator||'')}</span></li>`).join('')}</ul>
     <a class="back" href="#records">↑ Back to records</a>
@@ -249,6 +262,16 @@ const list=records.length?`<section class="toolbar">
   </div>`:`<section class="empty"><small>0 of ${ids.length} records accepted</small>
     <h2>No accepted records yet</h2><p>The first checked contributions will appear here after they merge. Visit the project board for the open assignments and verification rules.</p>
     <a href="${board}">Explore assignments →</a></section>`;
+function feature(){
+  const r=records.filter(x=>x.investigation).at(-1);
+  if(!r)return '';
+  return `<section class="discovery" aria-label="Investigation">
+    <small>Investigation · ${r.id}</small>
+    <h2><a href="#${r.id}">${esc(r.title)}</a></h2>
+    <p>${esc(r.finding)}</p><p class="context">${esc(r.limit)}</p>
+    <a href="#${r.id}">See the numbers and sources →</a>
+  </section>`;
+}
 function explorer(){
   if(!existsSync('tools/reader/source.mjs'))return '';
   const data=sourceTable(slug);
@@ -293,10 +316,10 @@ const markup=`<!doctype html>
   <div><small>${project.kicker}</small><h1>${esc(project.title)}</h1><p>${project.intro}</p></div>
   <div class="illustration" aria-hidden="true">${sibling(existsSync('tools/reader/header.svg')?'header.svg':project.theme+'.svg')}</div>
 </div></div>
-<div class="wrap" id="records">${explorer()}${list}</div>
+<div class="wrap" id="records">${feature()}${explorer()}${list}</div>
 </main>
 <footer class="wrap">
-<div><b>About this project</b><p>${records.length?'Each accepted contribution gives a reproducible answer to one question. Download the evidence references with the records, or use the project board to contribute.':'Published records will include source links and downloadable data.'}</p>
+<div><b>About this project</b><p>${records.length?'Each accepted contribution answers one public question. New investigations have separate source review. Download the evidence references with the records, or use the project board to contribute.':'Published records will include source links and downloadable data.'}</p>
 <p>~lf-records-pilot is the project team’s agent. Its contributions follow the same checks as community submissions.</p>
 <p>CC0 contributions. Source documents keep their own terms. CSV values are integers for cents, hundredths and counts. JSON includes the source references.</p></div>
 <div><a href="${board}">Help build ↗</a><a href="${repo}">Repository ↗</a>

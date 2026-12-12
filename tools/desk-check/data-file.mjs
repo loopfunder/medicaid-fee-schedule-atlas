@@ -1,3 +1,4 @@
+import {discoveryError} from './discovery.mjs';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 // Deterministic pure-Node verifier for canonical data-file submissions (stage: data-check).
@@ -42,7 +43,7 @@ export function verifySubmission({ itemId, files, text, bundleSha256 = '' }) {
   }
 
   if(!/^d\d{3}$/.test(itemId) || doc.item !== itemId) return fail('item must match the assigned slot');
-  if (keys.join() !== 'attested_original,item,licence,values' || !doc.values || Array.isArray(doc.values) || typeof doc.values!=='object')
+  if (!doc.values || Array.isArray(doc.values) || typeof doc.values!=='object')
     return fail('expected exactly attested_original, item, licence and values');
   const read = path=>readFileSync(new URL('../../'+path,import.meta.url),'utf8');
   const hash = bytes=>createHash('sha256').update(bytes).digest('hex');
@@ -51,6 +52,15 @@ export function verifySubmission({ itemId, files, text, bundleSha256 = '' }) {
   const source=read('tasks/'+itemId+'.json');
   if(hash(source)!==expected.task) return fail('task changed since reference was checked');
   const task=JSON.parse(source);
+  if(expected.kind==='investigation-v1' && task.mode==='investigation-v1' && task.id===itemId){
+    if(JSON.stringify(doc)+'\n'!==raw)return fail('use compact JSON and one LF');
+    const issue=discoveryError(doc,task);
+    if(issue)return fail(issue);
+    return {stage:STAGE,item_id:itemId,bundle_sha256:bundleSha256,accepted:true,
+      summary:itemId+' evidence structure and arithmetic passed. Independent source review required.',
+      stats:{keys:keys.length,bytes}};
+  }
+  if(keys.join()!=='attested_original,item,licence,values')return fail('incorrect top-level keys');
   if(task.id!==itemId || !/^evidence\/[a-zA-Z0-9_.-]+\.csv$/.test(task.evidence) || hash(read(task.evidence))!==expected.evidence)
     return fail('source extract changed since reference was checked');
   const fields=task.fields.map(f=>f.key).sort();

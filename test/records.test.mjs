@@ -23,8 +23,14 @@ test('every case binds its task and source extract, and every accepted record ve
     const taskPath='tasks/'+id+'.json', task=JSON.parse(readFileSync(taskPath));
     assert.equal(task.id,id);
     assert.equal(hash.task,sha(taskPath));
-    assert.equal(hash.evidence,sha(task.evidence));
-    assert.match(hash.answer,/^[a-f0-9]{64}$/);
+    if(Number(id.slice(1))<=18){
+      assert.equal(hash.evidence,sha(task.evidence));
+      assert.match(hash.answer,/^[a-f0-9]{64}$/);
+    }else{
+      assert.equal(hash.kind,'investigation-v1');
+      assert.equal(task.mode,hash.kind);
+      assert.equal(hash.answer,undefined);
+    }
     assert.ok(task.fields.every(f=>!('value' in f)));
     const path='data/'+id+'/data.json';
     if(!existsSync(path)) continue;
@@ -32,7 +38,8 @@ test('every case binds its task and source extract, and every accepted record ve
     assert.ok(check(text,id));
     assert.equal(check(text+'\n',id),false);
     const doc=JSON.parse(text);
-    const k=Object.keys(doc.values)[0];
+    const k=Object.keys(doc.values).find(name=>typeof doc.values[name]==='number')??Object.keys(doc.values)[0];
+    if(task.mode){doc.extra=true;assert.equal(check(JSON.stringify(doc)+'\n',id),false);continue}
     doc.values[k]=typeof doc.values[k]==='number'?doc.values[k]+1:'changed';
     assert.equal(check(JSON.stringify(doc)+'\n',id),false);
   }

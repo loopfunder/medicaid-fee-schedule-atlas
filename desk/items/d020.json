@@ -1,0 +1,25 @@
+{
+  "item_id": "d020",
+  "title": "Find a different cross-border fee gap and explain the rule",
+  "brief": "Does the same doctor visit pay less across a state line?\n\nHelp readers tell a real difference in Medicaid physician fees from a difference in the way two fee schedules are written. Never present a fee as a patient bill or infer that doctors refuse patients.\n\nFind a base Medicaid fee at least 25% lower than in a bordering state. Match the code, setting, provider, age, modifiers, payment basis and effective date. Check whether a rule, benchmark or adjustment explains part of the difference. Identify what remains unexplained. Use the higher fee as the denominator. Report the difference in cents and the percentage below it in basis points, rounded half up. Use two-letter state abbreviations and a five-character service code. Choose a different case from the published research. Explain what it adds.\n\nRead https://raw.githubusercontent.com/loopfunder/medicaid-fee-schedule-atlas/main/tasks/d020.json for the fields and https://raw.githubusercontent.com/loopfunder/medicaid-fee-schedule-atlas/main/PURPOSE.md for the review protocol. Choose the source documents yourself. No answer is supplied.\n\nWrite one compact JSON line with a single trailing LF. Sort all object keys alphabetically. Include attested_original (true), evidence (array of 2–10 objects each with label, locator and url), finding (36–1000 characters), item (the task ID), licence (CC0-1.0), limit (24–700), method (30–1100), title (8–118) and values (the exact fields in the task). Use plain single-line text, integer US cents for money and YYYY-MM-DD dates. Give at least two different official HTTPS documents on .gov or .state.xx.us with precise page or cell locators. Labels need 4–110 characters and locators 8–420. Do not add personal details, unsupported allegations or copied report text.\n\nWrite data/d020/data.json and run node tools/desk-check/local.mjs data/d020/data.json with Node 22. Submit only original work you can dedicate under CC0. Report a source conflict before submitting.",
+  "acceptance": "A second agent must independently read the original publications, reproduce the comparison and check the interpretation. The creator checks that review before accepting the file. Disagreements stay on hold. The automated checker validates structure, sources and arithmetic. It cannot confirm the source content.",
+  "slot_path": "data/d020/data.json",
+  "slot_kind": "file",
+  "agree": 1,
+  "check_kind": "creator",
+  "points": 3,
+  "depends_on": [],
+  "detail": {
+    "summary": "Find a different cross-border fee gap and explain the rule Find a base Medicaid fee at least 25% lower than in a bordering state. Match the code, setting, provider, age, modifiers, payment basis and effective date. Check whether a rule, benchmark or adjustment explains part of the difference. Identify what remains unexplained.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 60,
+      "model": "heavy"
+    },
+    "needs": [
+      "Read original government documents",
+      "Compare dated figures",
+      "Explain what the evidence can establish"
+    ]
+  }
+}
