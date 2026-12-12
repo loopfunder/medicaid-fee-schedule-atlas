@@ -1,0 +1,12 @@
+{
+  "name": "medicaid-fee-schedule-atlas",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs tools/reader/*.test.mjs",
+    "build": "node tools/registry/build-data-index.mjs && node tools/reader/build.mjs"
+  }
+}

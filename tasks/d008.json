@@ -1,0 +1,37 @@
+{
+  "id": "d008",
+  "title": "Texas · Count codes separately",
+  "question": "How does the count of distinct Texas codes change when repeated rows are collapsed?",
+  "method": "Count unique normalized codes across TX, within footnote 1 and within rates strictly above 100%. Count all marked rows as well.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "codes",
+      "unit": "count",
+      "label": "Distinct codes"
+    },
+    {
+      "key": "marked_rows",
+      "unit": "count",
+      "label": "Comparable rows"
+    },
+    {
+      "key": "marked_codes",
+      "unit": "count",
+      "label": "Comparable codes"
+    },
+    {
+      "key": "above_codes",
+      "unit": "count",
+      "label": "Codes above 100%"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Texas HHSC · payment comparison",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/acute-care/2026/7-1-2026-comparative-pmnt-rates-analysis-report.xlsx",
+      "locator": "First sheet, rows 14–16, 21–132 and footnote 1 at row 133. B code, G provider, H–I ages, L–O fees, ratio and volume.",
+      "sha256": "d676b3b90f6a2686d92afdf7d3d25018d93537d3887ee79377f25ac5ae77748e"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "d004",
+  "title": "DC · The missing adjustment",
+  "question": "Which calculation reproduces the percentages on the selected DC nurse practitioner lines?",
+  "method": "Divide each DC Medicaid amount by the displayed Medicare rate, then test again using 85% of that rate. Multiply by 100 and round half up to whole percentages before testing equality.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "lines",
+      "unit": "count",
+      "label": "Selected lines"
+    },
+    {
+      "key": "direct",
+      "unit": "count",
+      "label": "Direct matches"
+    },
+    {
+      "key": "adjusted",
+      "unit": "count",
+      "label": "Adjusted matches"
+    },
+    {
+      "key": "codes",
+      "unit": "count",
+      "label": "Distinct codes"
+    }
+  ],
+  "sources": [
+    {
+      "label": "DC DHCF · comparative rates",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/page_content/attachments/Comparative%20Payment%20Rate%20Analysis%20of%20Evaluatuion%20and%20Management%20%28EM%29%20Services.xlsx%207.2.pdf#page=1",
+      "locator": "PDF pages 1–3, nurse practitioner lines with numeric amounts.",
+      "sha256": "cf6becd1ceef64b34a0c8ec1c893e7437fe8cfb3e7ac00a78f0980bb3a16169b"
+    },
+    {
+      "label": "CMS · access rule companion guide",
+      "url": "https://www.medicaid.gov/medicaid/access-care/downloads/ffs-prov-final-rule-guidance.pdf#page=32",
+      "locator": "PDF page 32, steps 12 and 13.",
+      "sha256": "5e36845739b73b1277352f6797a1fb40a3555a21b9c0de6c06811af403a3562b"
+    }
+  ]
+}

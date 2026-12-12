@@ -1,0 +1,37 @@
+{
+  "id": "d005",
+  "title": "California · One price, two percentages",
+  "question": "Why do Medi-Cal rows 22 and 199 show different comparisons for 99213?",
+  "method": "Compare the two primary care rows. Divide the nurse practitioner group Medicare amount by the physician group amount. Compute each Medicaid fee divided by its displayed denominator. Report ratios as integer basis points (100 per percentage point), rounding half up only at the end.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "fee_cents",
+      "unit": "cents",
+      "label": "Shared base rate"
+    },
+    {
+      "key": "factor_bp",
+      "unit": "count",
+      "label": "Medicare factor, bp"
+    },
+    {
+      "key": "physician_bp",
+      "unit": "count",
+      "label": "Physician group, bp"
+    },
+    {
+      "key": "np_bp",
+      "unit": "count",
+      "label": "Practitioner group, bp"
+    }
+  ],
+  "sources": [
+    {
+      "label": "California DHCS · Medi-Cal comparison",
+      "url": "https://www.dhcs.ca.gov/file/ffs-cpra-prov-2026/",
+      "locator": "First visible sheet. A–D code, category, age and provider. F–I rates, ratio and volume. See notes above the table.",
+      "sha256": "573b00b7e87da354ab67b5d35f8a4f65b85c4a73d8ce4503e29f980e48c878df"
+    }
+  ]
+}

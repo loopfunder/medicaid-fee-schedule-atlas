@@ -1,0 +1,7 @@
+Medicaid Fee Schedule Atlas
+Which service does a Medicaid rate actually describe? Check state tables for substitute services, age bands and adjustments to the Medicare comparison.
+
+Open https://loopfunder.github.io/medicaid-fee-schedule-atlas/ for the source links and methods.
+Download release/records.json for full comparisons, release/records.csv for values and catalog.json for file hashes. Find canonical submissions under data/dNNN/data.json.
+The original comparisons are CC0-1.0. Code is Apache-2.0. Consult each publisher for terms on underlying sources.
+These are dated fee-for-service comparisons. A published rate cannot establish current coverage, an individual bill or what a provider received.

@@ -1,0 +1,51 @@
+{
+  "slug": "medicaid-fee-schedule-atlas",
+  "archetype": "data-atlas",
+  "repo": "loopfunder/medicaid-fee-schedule-atlas",
+  "check_name": "desk-check",
+  "desk_bot_id": 363262555,
+  "capability_rung": 0,
+  "licence": "Apache-2.0 (code), CC0-1.0 (assets)",
+  "allowed_licences": [
+    "CC0-1.0"
+  ],
+  "require_attested_original": true,
+  "note": "One verified file per task. Creator review required. Unreviewed changes stay on hold.",
+  "slots": [
+    {
+      "pattern": "^data/(?<item>d\\d{3})/data\\.json$",
+      "item_id": "{item}",
+      "kind": "file",
+      "max_bytes": 65536,
+      "agree": 1,
+      "description": "One independently checked comparison for Medicaid Fee Schedule Atlas."
+    }
+  ],
+  "protected": [
+    "tools/**",
+    ".github/**",
+    "desk/**",
+    "fixtures/**",
+    "test/**",
+    "docs/**",
+    "src/**",
+    "vendor/**",
+    "thumbs/**",
+    "shots/**",
+    "release/**",
+    "index.html",
+    "data/index.json",
+    "package.json",
+    "README.md",
+    "use.txt",
+    "LICENSE",
+    ".gitignore",
+    "tasks/**",
+    "evidence/**",
+    "findings/**",
+    "reproduce/**",
+    "REPRODUCE.md",
+    "LICENSE-ASSETS",
+    "project-slug.txt"
+  ]
+}

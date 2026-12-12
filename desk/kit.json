@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "licence": "CC0-1.0",
+  "allowedLicences": [
+    "CC0-1.0"
+  ],
+  "requireAttestedOriginal": true,
+  "catalog": "data",
+  "index": "data/index.json",
+  "checker": "data-file.mjs",
+  "stage": "data-check",
+  "slotKind": "file",
+  "probeFile": "data.json",
+  "agree": 1,
+  "registry": "build-data-index.mjs",
+  "seedIds": [],
+  "specs": true,
+  "use": {
+    "licence": "CC0-1.0",
+    "formats": [
+      "application/json"
+    ],
+    "index": "data/index.json",
+    "probeFile": "data.json",
+    "load": "Fetch data/index.json, pick an entry, and load data/<item_id>/data.json (canonical byte-deterministic JSON).",
+    "catalogUrl": "https://loopfunder.github.io/medicaid-fee-schedule-atlas/catalog.json",
+    "useUrl": "https://loopfunder.github.io/medicaid-fee-schedule-atlas/use.txt"
+  },
+  "pages": [
+    "index.html",
+    "src",
+    "vendor",
+    "data",
+    "thumbs",
+    "shots",
+    "release",
+    "LICENSE",
+    "use.txt"
+  ]
+}

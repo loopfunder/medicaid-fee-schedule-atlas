@@ -1,0 +1,1008 @@
+region,rate_year,row,code,source_code,basis,provider,context,medicaid,medicare_displayed,report_pct,claims
+TX,2025,21,99202,99202,listed,Physician,"age 0-20, modifier none",48.29,69.86844,69.11561,1259
+TX,2025,22,99202,99202,listed,Physician,"age 21-999, modifier none",41.09,69.86844,58.81053,603
+TX,2025,23,99202,99202,listed,Physician,"age 10-20, modifier TH",48.29,69.86844,69.11561,28
+TX,2025,24,99202,99202,listed,Physician,"age 21-55, modifier TH",41.09,69.86844,58.81053,122
+TX,2025,25,99203,99203,listed,Physician,"age 0-20, modifier none",65.25,109.007705,59.85815,12970
+TX,2025,26,99203,99203,listed,Physician,"age 21-999, modifier none",55.52,109.007705,50.93218,5561
+TX,2025,27,99203,99203,listed,Physician,"age 10-20, modifier TH",65.25,109.007705,59.85815,332
+TX,2025,28,99203,99203,listed,Physician,"age 21-55, modifier TH",55.52,109.007705,50.93218,1241
+TX,2025,29,99204,99204,listed,Physician,"age 0-20, modifier none",95.47,163.34982499999998,58.44512,6521
+TX,2025,30,99204,99204,listed,Physician,"age 21-999, modifier none",81.24,163.34982499999998,49.73375,7759
+TX,2025,31,99204,99204,listed,Physician,"age 10-20, modifier TH",95.47,163.34982499999998,58.44512,575
+TX,2025,32,99204,99204,listed,Physician,"age 21-55, modifier TH",81.24,163.34982499999998,49.73375,2325
+TX,2025,33,99205,99205,listed,Physician,"age 0-20, modifier none",118.7,215.75115499999998,55.01709,719
+TX,2025,34,99205,99205,listed,Physician,"age 21-999, modifier none",101,215.75115499999998,46.81319,1279
+TX,2025,35,99205,99205,listed,Physician,"age 10-20, modifier TH",118.7,215.75115499999998,55.01709,53
+TX,2025,36,99205,99205,listed,Physician,"age 21-55, modifier TH",101,215.75115499999998,46.81319,240
+TX,2025,37,99211,99211,listed,Physician,"age 0-20, modifier none",15.86,22.642549999999996,70.04511,1018
+TX,2025,38,99211,99211,listed,Physician,"age 21-999, modifier none",13.49,22.642549999999996,59.5781,2439
+TX,2025,39,99211,99211,listed,Physician,"age 10-20, modifier TH",15.86,22.642549999999996,70.04511,43
+TX,2025,40,99211,99211,listed,Physician,"age 21-55, modifier TH",13.49,22.642549999999996,59.5781,269
+TX,2025,41,99212,99212,listed,Physician,"age 0-20, modifier none",26.54,54.98905,48.26415,5876
+TX,2025,42,99212,99212,listed,Physician,"age 21-999, modifier none",22.59,54.98905,41.08091,3897
+TX,2025,43,99212,99212,listed,Physician,"age 10-20, modifier TH",26.54,54.98905,48.26415,80
+TX,2025,44,99212,99212,listed,Physician,"age 21-55, modifier TH",22.59,54.98905,41.08091,437
+TX,2025,45,99213,99213,listed,Physician,"age 0-20, modifier none",39.9,88.95287499999999,44.85521,67038
+TX,2025,46,99213,99213,listed,Physician,"age 21-999, modifier none",33.95,88.95287499999999,38.16628,37412
+TX,2025,47,99213,99213,listed,Physician,"age 10-20, modifier TH",39.9,88.95287499999999,44.85521,1041
+TX,2025,48,99213,99213,listed,Physician,"age 21-55, modifier TH",33.95,88.95287499999999,38.16628,6043
+TX,2025,49,99214,99214,listed,Physician,"age 0-20, modifier none",56.03,125.180955,44.7592,27339
+TX,2025,50,99214,99214,listed,Physician,"age 21-999, modifier none",47.68,125.180955,38.08886,41679
+TX,2025,51,99214,99214,listed,Physician,"age 10-20, modifier TH",56.03,125.180955,44.7592,694
+TX,2025,52,99214,99214,listed,Physician,"age 21-55, modifier TH",47.68,125.180955,38.08886,5200
+TX,2025,53,99215,99215,listed,Physician,"age 0-20, modifier none",86.26,175.641495,49.1114,1830
+TX,2025,54,99215,99215,listed,Physician,"age 21-999, modifier none",73.4,175.641495,41.78967,3373
+TX,2025,55,99215,99215,listed,Physician,"age 10-20, modifier TH",86.26,175.641495,49.1114,41
+TX,2025,56,99215,99215,listed,Physician,"age 21-55, modifier TH",73.4,175.641495,41.78967,391
+TX,2025,57,99381,99381,listed,Physician,"age 0-1, modifier none",89.58,106.09651999999998,84.43255,17231
+TX,2025,58,99382,99382,listed,Physician,"age 2-4, modifier none",98.02,111.27195999999999,88.09048,3751
+TX,2025,59,99383,99383,listed,Physician,"age 7-11, modifier none",97.62,115.47700499999999,84.53631,4778
+TX,2025,60,99384,99384,listed,Physician,"age 12-17, modifier none",106.46,129.709465,82.07574,2799
+TX,2025,61,99385,99385,listed,Physician,"age 18-39, modifier none",85.29,126.15135,67.60926,6045
+TX,2025,62,99386,99386,listed,Physician,"age 40-64, modifier none",94.1,145.235785,64.79119,855
+TX,2025,63,99387,99387,listed,Physician,"age 65-999, modifier none",103.1,157.85092,65.31479,<10
+TX,2025,64,99391,99391,listed,Physician,"age 0-1, modifier none",82.42,95.09871,86.66784,34496
+TX,2025,65,99392,99392,listed,Physician,"age 2-4, modifier none",84.04,101.24454499999999,83.00694,13104
+TX,2025,66,99393,99393,listed,Physician,"age 7-11, modifier none",89.8,101.24454499999999,88.69614,13900
+TX,2025,67,99394,99394,listed,Physician,"age 12-17, modifier none",97.94,110.62503,88.53331,8869
+TX,2025,68,99395,99395,listed,Physician,"age 18-39, modifier none",74.02,113.85968,65.00984,1299
+TX,2025,69,99396,99396,listed,Physician,"age 40-64, modifier none",76.37,120.97591,63.12827,1895
+TX,2025,70,99397,99397,listed,Physician,"age 65-999, modifier none",85.65,130.356395,65.70449,20
+TX,2025,72,99402,99402,listed,Physician,"age 0-999, modifier none",43.14,60.487955,71.31998,0
+TX,2025,74,99404,99404,listed,Physician,"age 0-999, modifier none",95.51,106.74345,89.47622,0
+TX,2025,75,99406,99406,listed,Physician,"age 10-20, modifier none",12.44,13.908994999999999,89.43853,<10
+TX,2025,76,99406,99406,listed,Physician,"age 21-999, modifier none",11.18,13.908994999999999,80.37964,170
+TX,2025,77,99407,99407,listed,Physician,"age 10-20, modifier none",24.28,26.524129999999996,91.53929,<10
+TX,2025,78,99407,99407,listed,Physician,"age 21-999, modifier none",21.82,26.524129999999996,82.26472,41
+TX,2025,79,99408,99408,listed,Physician,"age 10-20, modifier none",30.05,32.99343,91.07874,<10
+TX,2025,80,99408,99408,listed,Physician,"age 21-999, modifier none",27,32.99343,81.83447,23
+TX,2025,81,99408,99408,listed,"Licensed Psychological Associates, Provisionally Licensed Psychologist, Licensed Clinical Social Workers, Licensed Marriage and Family Therapists, and Licensed Professional Counselors","age 10-20, modifier none",21.035,28.044415499999996,75.00602,<10
+TX,2025,82,99408,99408,listed,"Licensed Psychological Associates, Provisionally Licensed Psychologist, Licensed Clinical Social Workers, Licensed Marriage and Family Therapists, and Licensed Professional Counselors","age 21-999, modifier none",18.9,28.044415499999996,67.3931,<10
+TX,2025,83,99409,99409¹,comparable benefit,Physician,"age 10-999, modifier none",14.78,63.399139999999996,23.31262,349
+TX,2025,84,99412,99412¹,comparable benefit,Physician,"age 0-999, modifier none",42.47,23.93641,177.42844,16
+TX,2025,85,99415,99415¹,comparable benefit,Physician,"age 0-20, modifier none",99.53,20.05483,496.28942,0
+TX,2025,86,99416,99416¹,comparable benefit,Physician,"age 0-20, modifier none",47.92,9.380484999999998,510.84779,0
+TX,2025,87,99421,99421¹,comparable benefit,Physician,"age 0-999, modifier none",15.86,14.555925,108.95907,<10
+TX,2025,88,99421,99421¹,comparable benefit,Physician,"age 21-999, modifier none",13.49,14.555925,92.67704,37
+TX,2025,89,99422,99422¹,comparable benefit,Physician,"age 0-999, modifier none",26.54,28.46492,93.23757,615
+TX,2025,90,99422,99422¹,comparable benefit,Physician,"age 21-999, modifier none",22.59,28.46492,79.36084,1026
+TX,2025,91,99423,99423¹,comparable benefit,Physician,"age 0-999, modifier none",39.9,44.961634999999994,88.74232,2618
+TX,2025,92,99423,99423¹,comparable benefit,Physician,"age 21-999, modifier none",33.95,44.961634999999994,75.50882,5201
+TX,2025,100,99447,99447¹,comparable benefit,Physician,"age 0-20, modifier none",74.47,34.610755,215.16433,24
+TX,2025,101,99447,99447¹,comparable benefit,Physician,"age 21-999, modifier none",63.37,34.610755,183.09338,15
+TX,2025,102,99448,99448¹,comparable benefit,Physician,"age 0-999, modifier none",96.22,51.430935,187.08585,520
+TX,2025,103,99448,99448¹,comparable benefit,Physician,"age 21-999, modifier none",81.87,51.430935,159.18435,101
+TX,2025,104,99449,99449¹,comparable benefit,Physician,"age 0-999, modifier none",134.92,69.544975,194.00395,1155
+TX,2025,105,99449,99449¹,comparable benefit,Physician,"age 21-999, modifier none",114.8,69.544975,165.07303,279
+TX,2025,112,99473,99473,listed,Physician,"age 0-999, modifier none",9.22,13.908994999999999,66.28804,<10
+TX,2025,113,99474,99474,listed,Physician,"age 0-999, modifier none",12.5,16.496715,75.77266,0
+TX,2025,114,99483,99483¹,comparable benefit,Physician,"age 0-20, modifier none",77.18,266.211695,28.99196,15
+TX,2025,115,99483,99483¹,comparable benefit,Physician,"age 21-999, modifier none",73.51,266.211695,27.61336,<10
+TX,2025,116,99483,99483¹,comparable benefit,"Licensed Psychological Associates, Provisionally Licensed Psychologist, Licensed Clinical Social Workers, Licensed Marriage and Family Therapists, and Licensed Professional Counselors","age 0-20, modifier none",54.026,226.27994075,23.87574,0
+TX,2025,117,99483,99483¹,comparable benefit,"Licensed Psychological Associates, Provisionally Licensed Psychologist, Licensed Clinical Social Workers, Licensed Marriage and Family Therapists, and Licensed Professional Counselors","age 21-999, modifier none",51.457,226.27994075,22.74042,0
+TX,2025,118,99484,99484¹,comparable benefit,Physician,"age 0-999, modifier none",49.45,53.04825999999999,93.21701,<10
+TX,2025,123,99492,99492,listed,Physician,"age 0-999, modifier none",131.5,145.235785,90.54242,22
+TX,2025,124,99493,99493,listed,Physician,"age 0-999, modifier none",131.5,133.59104499999998,98.43474,47
+TX,2025,125,99494,99494,listed,Physician,"age 0-999, modifier none",50.28,55.959444999999995,89.85078,20
+CA,2025,9,99416,99416,listed,Physicians Group,"Primary Care, Adult and Child",8.17,10.885366873620686,75.05489,S
+CA,2025,10,99416,99416,listed,Physicians,"Primary Care, Adult and Child",8.17,10.885366873620686,75.05489,S
+CA,2025,11,99415,99415,listed,Physicians Group,"Primary Care, Adult and Child",17.77,23.498393774137927,75.62219,S
+CA,2025,12,99415,99415,listed,Physicians,"Primary Care, Adult and Child",17.77,23.498393774137927,75.62219,S
+CA,2025,13,99453,99453,listed,Physicians Group,"Primary Care, Adult and Child",17.94,22.917372556379302,78.28123,258
+CA,2025,14,99453,99453,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",17.94,22.917372556379302,78.28123,258
+CA,2025,15,99453,99453,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,22.917372556379302,78.28123,258
+CA,2025,16,99453,99453,listed,Physicians,"Primary Care, Adult and Child",17.94,22.917372556379302,78.28123,11
+CA,2025,17,99453,99453,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",17.94,22.917372556379302,78.28123,11
+CA,2025,18,99453,99453,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,22.917372556379302,78.28123,11
+CA,2025,19,99426,99426,listed,Physicians Group,"Primary Care, Adult and Child",55,66.97903869465516,82.11524,15
+CA,2025,20,99425,99425,listed,Physicians Group,"Primary Care, Adult and Child",52.27,63.539122267241375,82.26428,S
+CA,2025,21,99424,99424,listed,Physicians Group,"Primary Care, Adult and Child",72.81,86.16290014327585,84.50273,S
+CA,2025,22,99213,99213,listed,Physicians Group,"Primary Care, Adult and Child",82.02,96.84045748534481,84.69601,152792
+CA,2025,23,99213,99213,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",82.02,96.84045748534481,84.69601,152792
+CA,2025,24,99213,99213,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,96.84045748534481,84.69601,152792
+CA,2025,25,99213,99213,listed,Physicians,"Primary Care, Adult and Child",82.02,96.84045748534481,84.69601,32293
+CA,2025,26,99213,99213,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",82.02,96.84045748534481,84.69601,32293
+CA,2025,27,99213,99213,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,96.84045748534481,84.69601,32293
+CA,2025,28,99457,99457,listed,Physicians Group,"Primary Care, Adult and Child",44.84,52.82550415465518,84.88324,778
+CA,2025,29,99457,99457,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",44.84,52.82550415465518,84.88324,778
+CA,2025,30,99457,99457,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,52.82550415465518,84.88324,778
+CA,2025,31,99457,99457,listed,Physicians,"Primary Care, Adult and Child",44.84,52.82550415465518,84.88324,66
+CA,2025,32,99457,99457,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",44.84,52.82550415465518,84.88324,66
+CA,2025,33,99457,99457,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,52.82550415465518,84.88324,66
+CA,2025,34,99483,99483,listed,Physicians Group,"Primary Care, Adult and Child",247.09,290.6432183753448,85.01489,175
+CA,2025,35,99483,99483,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,290.6432183753448,85.01489,175
+CA,2025,36,99483,99483,listed,Physicians,"Primary Care, Adult and Child",247.09,290.6432183753448,85.01489,85
+CA,2025,37,99483,99483,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,290.6432183753448,85.01489,85
+CA,2025,38,99212,99212,listed,Physicians Group,"Primary Care, Adult and Child",51.66,60.600610051724125,85.24667,27284
+CA,2025,39,99212,99212,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",51.66,60.600610051724125,85.24667,27284
+CA,2025,40,99212,99212,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,60.600610051724125,85.24667,27284
+CA,2025,41,99212,99212,listed,Physicians,"Primary Care, Adult and Child",51.66,60.600610051724125,85.24667,4472
+CA,2025,42,99212,99212,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",51.66,60.600610051724125,85.24667,4472
+CA,2025,43,99212,99212,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,60.600610051724125,85.24667,4472
+CA,2025,44,99215,99215,listed,Physicians Group,"Primary Care, Adult and Child",162.11,189.84045964155172,85.39276,148888
+CA,2025,45,99215,99215,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",162.11,189.84045964155172,85.39276,148888
+CA,2025,46,99215,99215,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,189.84045964155172,85.39276,148888
+CA,2025,47,99215,99215,listed,Physicians,"Primary Care, Adult and Child",162.11,189.84045964155172,85.39276,3817
+CA,2025,48,99215,99215,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",162.11,189.84045964155172,85.39276,3817
+CA,2025,49,99215,99215,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,189.84045964155172,85.39276,3817
+CA,2025,50,99214,99214,listed,Physicians Group,"Primary Care, Adult and Child",115.88,135.65917982431034,85.41995,230422
+CA,2025,51,99214,99214,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",115.88,135.65917982431034,85.41995,230422
+CA,2025,52,99214,99214,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,135.65917982431034,85.41995,230422
+CA,2025,53,99214,99214,listed,Physicians,"Primary Care, Adult and Child",115.88,135.65917982431034,85.41995,25369
+CA,2025,54,99214,99214,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",115.88,135.65917982431034,85.41995,25369
+CA,2025,55,99214,99214,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,135.65917982431034,85.41995,25369
+CA,2025,56,99397,99397,listed,Physicians Group,"Primary Care, Adult and Child",121.16,141.78574077189654,85.45288,155
+CA,2025,57,99397,99397,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",121.16,141.78574077189654,85.45288,155
+CA,2025,58,99397,99397,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,141.78574077189654,85.45288,155
+CA,2025,59,99397,99397,listed,Physicians,"Primary Care, Adult and Child",121.16,141.78574077189654,85.45288,48
+CA,2025,60,99397,99397,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",121.16,141.78574077189654,85.45288,48
+CA,2025,61,99397,99397,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,141.78574077189654,85.45288,48
+CA,2025,62,99396,99396,listed,Physicians Group,"Primary Care, Adult and Child",112.2,131.18464386344823,85.5283,1374
+CA,2025,63,99396,99396,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",112.2,131.18464386344823,85.5283,1374
+CA,2025,64,99396,99396,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,131.18464386344823,85.5283,1374
+CA,2025,65,99396,99396,listed,Physicians,"Primary Care, Adult and Child",112.2,131.18464386344823,85.5283,218
+CA,2025,66,99396,99396,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",112.2,131.18464386344823,85.5283,218
+CA,2025,67,99396,99396,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,131.18464386344823,85.5283,218
+CA,2025,68,99205,99205,listed,Physicians Group,"Primary Care, Adult and Child",197.98,231.26880836879315,85.60601,19175
+CA,2025,69,99205,99205,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",197.98,231.26880836879315,85.60601,19175
+CA,2025,70,99205,99205,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,231.26880836879315,85.60601,19175
+CA,2025,71,99205,99205,listed,Physicians,"Primary Care, Adult and Child",197.98,231.26880836879315,85.60601,1983
+CA,2025,72,99205,99205,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",197.98,231.26880836879315,85.60601,1983
+CA,2025,73,99205,99205,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,231.26880836879315,85.60601,1983
+CA,2025,74,99211,99211,listed,Physicians Group,"Primary Care, Adult and Child",22,25.68655642137932,85.64791,9093
+CA,2025,75,99211,99211,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",22,25.68655642137932,85.64791,9093
+CA,2025,76,99211,99211,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,25.68655642137932,85.64791,9093
+CA,2025,77,99211,99211,listed,Physicians,"Primary Care, Adult and Child",22,25.68655642137932,85.64791,1408
+CA,2025,78,99211,99211,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",22,25.68655642137932,85.64791,1408
+CA,2025,79,99211,99211,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,25.68655642137932,85.64791,1408
+CA,2025,80,99387,99387,listed,Physicians Group,"Primary Care, Adult and Child",146.75,171.26202428724145,85.68741,213
+CA,2025,81,99387,99387,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",146.75,171.26202428724145,85.68741,213
+CA,2025,82,99387,99387,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,171.26202428724145,85.68741,213
+CA,2025,83,99387,99387,listed,Physicians,"Primary Care, Adult and Child",146.75,171.26202428724145,85.68741,122
+CA,2025,84,99387,99387,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",146.75,171.26202428724145,85.68741,122
+CA,2025,85,99387,99387,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,171.26202428724145,85.68741,122
+CA,2025,86,99458,99458,listed,Physicians Group,"Primary Care, Adult and Child",35.79,41.74132899965517,85.74236,267
+CA,2025,87,99458,99458,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",35.79,41.74132899965517,85.74236,267
+CA,2025,88,99458,99458,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,41.74132899965517,85.74236,267
+CA,2025,89,99386,99386,listed,Physicians Group,"Primary Care, Adult and Child",135.01,157.3757610689655,85.78831,958
+CA,2025,90,99386,99386,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",135.01,157.3757610689655,85.78831,958
+CA,2025,91,99386,99386,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,157.3757610689655,85.78831,958
+CA,2025,92,99386,99386,listed,Physicians,"Primary Care, Adult and Child",135.01,157.3757610689655,85.78831,356
+CA,2025,93,99386,99386,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",135.01,157.3757610689655,85.78831,356
+CA,2025,94,99386,99386,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,157.3757610689655,85.78831,356
+CA,2025,95,99439,99439,listed,Physicians Group,"Primary Care, Adult and Child",42.99,50.09745611448275,85.81274,1239
+CA,2025,96,99439,99439,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",42.99,50.09745611448275,85.81274,1239
+CA,2025,97,99439,99439,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,50.09745611448275,85.81274,1239
+CA,2025,98,99203,99203,listed,Physicians Group,"Primary Care, Adult and Child",101.27,117.895575112931,85.89805,36138
+CA,2025,99,99203,99203,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",101.27,117.895575112931,85.89805,36138
+CA,2025,100,99203,99203,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,117.895575112931,85.89805,36138
+CA,2025,101,99203,99203,listed,Physicians,"Primary Care, Adult and Child",101.27,117.895575112931,85.89805,6297
+CA,2025,102,99203,99203,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",101.27,117.895575112931,85.89805,6297
+CA,2025,103,99203,99203,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,117.895575112931,85.89805,6297
+CA,2025,104,99490,99490,listed,Physicians Group,"Primary Care, Adult and Child",56.43,65.45018694913794,86.21824,1352
+CA,2025,105,99490,99490,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",56.43,65.45018694913794,86.21824,1352
+CA,2025,106,99490,99490,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,65.45018694913794,86.21824,1352
+CA,2025,107,99490,99490,listed,Physicians,"Primary Care, Adult and Child",56.43,65.45018694913794,86.21824,75
+CA,2025,108,99490,99490,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",56.43,65.45018694913794,86.21824,75
+CA,2025,109,99490,99490,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,65.45018694913794,86.21824,75
+CA,2025,110,99204,99204,listed,Physicians Group,"Primary Care, Adult and Child",151.9,175.68609970810354,86.46102,49940
+CA,2025,111,99204,99204,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",151.9,175.68609970810354,86.46102,49940
+CA,2025,112,99204,99204,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,175.68609970810354,86.46102,49940
+CA,2025,113,99204,99204,listed,Physicians,"Primary Care, Adult and Child",151.9,175.68609970810354,86.46102,7788
+CA,2025,114,99204,99204,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",151.9,175.68609970810354,86.46102,7788
+CA,2025,115,99204,99204,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,175.68609970810354,86.46102,7788
+CA,2025,116,99491,99491,listed,Physicians Group,"Primary Care, Adult and Child",76.24,87.84782932827585,86.78644,261
+CA,2025,117,99491,99491,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",76.24,87.84782932827585,86.78644,261
+CA,2025,118,99491,99491,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,87.84782932827585,86.78644,261
+CA,2025,119,99491,99491,listed,Physicians,"Primary Care, Adult and Child",76.24,87.84782932827585,86.78644,28
+CA,2025,120,99491,99491,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",76.24,87.84782932827585,86.78644,28
+CA,2025,121,99491,99491,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,87.84782932827585,86.78644,28
+CA,2025,122,99437,99437,listed,Physicians Group,"Primary Care, Adult and Child",53.87,62.010270521724124,86.87271,78
+CA,2025,123,99437,99437,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",53.87,62.010270521724124,86.87271,78
+CA,2025,124,99437,99437,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,62.010270521724124,86.87271,78
+CA,2025,125,99497,99497,listed,Physicians Group,"Primary Care, Adult and Child",74.32,84.79012583724136,87.65172,6221
+CA,2025,126,99497,99497,listed,Physicians,"Primary Care, Adult and Child",74.32,84.79012583724136,87.65172,854
+CA,2025,127,99498,99498,listed,Physicians Group,"Primary Care, Adult and Child",63.94,72.66017718327583,87.99868,398
+CA,2025,128,99498,99498,listed,Physicians,"Primary Care, Adult and Child",63.94,72.66017718327583,87.99868,50
+CA,2025,129,99407,99407,listed,Physicians Group,"Primary Care, Adult and Child",24.78,28.13083642482759,88.08839,620
+CA,2025,130,99407,99407,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",24.78,28.13083642482759,88.08839,620
+CA,2025,131,99407,99407,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,28.13083642482759,88.08839,620
+CA,2025,132,99407,99407,listed,Physicians,"Primary Care, Adult and Child",24.78,28.13083642482759,88.08839,125
+CA,2025,133,99407,99407,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",24.78,28.13083642482759,88.08839,125
+CA,2025,134,99407,99407,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,28.13083642482759,88.08839,125
+CA,2025,135,99416,99416,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",8.17,9.252561842577583,88.29987,S
+CA,2025,136,99416,99416,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",8.17,9.252561842577583,88.29987,S
+CA,2025,137,99492,99492,listed,Physicians Group,"Primary Care, Adult and Child",141.26,159.94722974120685,88.31663,64
+CA,2025,138,99492,99492,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",141.26,159.94722974120685,88.31663,64
+CA,2025,139,99492,99492,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,159.94722974120685,88.31663,64
+CA,2025,140,99492,99492,listed,Physicians,"Primary Care, Adult and Child",141.26,159.94722974120685,88.31663,S
+CA,2025,141,99492,99492,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",141.26,159.94722974120685,88.31663,S
+CA,2025,142,99492,99492,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,159.94722974120685,88.31663,S
+CA,2025,143,99415,99415,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",17.77,19.973634708017237,88.96728,S
+CA,2025,144,99415,99415,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",17.77,19.973634708017237,88.96728,S
+CA,2025,145,99493,99493,listed,Physicians Group,"Primary Care, Adult and Child",129.39,144.96871444965515,89.25374,182
+CA,2025,146,99493,99493,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",129.39,144.96871444965515,89.25374,182
+CA,2025,147,99493,99493,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,144.96871444965515,89.25374,182
+CA,2025,148,99493,99493,listed,Physicians,"Primary Care, Adult and Child",129.39,144.96871444965515,89.25374,S
+CA,2025,149,99493,99493,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",129.39,144.96871444965515,89.25374,S
+CA,2025,150,99493,99493,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,144.96871444965515,89.25374,S
+CA,2025,151,99406,99406,listed,Physicians Group,"Primary Care, Adult and Child",13.37,14.878151909827585,89.86331,2909
+CA,2025,152,99406,99406,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",13.37,14.878151909827585,89.86331,2909
+CA,2025,153,99406,99406,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,14.878151909827585,89.86331,2909
+CA,2025,154,99406,99406,listed,Physicians,"Primary Care, Adult and Child",13.37,14.878151909827585,89.86331,1168
+CA,2025,155,99406,99406,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",13.37,14.878151909827585,89.86331,1168
+CA,2025,156,99406,99406,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,14.878151909827585,89.86331,1168
+CA,2025,157,99202,99202,listed,Physicians Group,"Primary Care, Adult and Child",69.3,76.67370859534482,90.383,7644
+CA,2025,158,99202,99202,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",69.3,76.67370859534482,90.383,7644
+CA,2025,159,99202,99202,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,76.67370859534482,90.383,7644
+CA,2025,160,99202,99202,listed,Physicians,"Primary Care, Adult and Child",69.3,76.67370859534482,90.383,562
+CA,2025,161,99202,99202,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",69.3,76.67370859534482,90.383,562
+CA,2025,162,99202,99202,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,76.67370859534482,90.383,562
+CA,2025,163,99427,99427,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",42.68,47.09010998926723,90.63474,S
+CA,2025,164,99427,99427,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",42.68,47.09010998926723,90.63474,S
+CA,2025,165,99451,99451,listed,Physicians Group,"Primary Care, Adult and Child",31.8,34.80893865931035,91.35584,1107
+CA,2025,166,99451,99451,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",31.8,34.80893865931035,91.35584,1107
+CA,2025,167,99451,99451,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,34.80893865931035,91.35584,1107
+CA,2025,168,99451,99451,listed,Physicians,"Primary Care, Adult and Child",31.8,34.80893865931035,91.35584,44
+CA,2025,169,99451,99451,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",31.8,34.80893865931035,91.35584,44
+CA,2025,170,99451,99451,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,34.80893865931035,91.35584,44
+CA,2025,171,99453,99453,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,172,99453,99453,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,173,99453,99453,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,174,99453,99453,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,175,99453,99453,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,176,99453,99453,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,177,99453,99453,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,178,99453,99453,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,179,99453,99453,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,180,99453,99453,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,181,99453,99453,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,182,99453,99453,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,183,99453,99453,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,184,99453,99453,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,185,99453,99453,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,186,99453,99453,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,187,99453,99453,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",17.94,19.479766672922405,92.09556,S
+CA,2025,188,99494,99494,listed,Physicians Group,"Primary Care, Adult and Child",57.88,61.3663632463793,94.31877,162
+CA,2025,189,99494,99494,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",57.88,61.3663632463793,94.31877,162
+CA,2025,190,99494,99494,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,61.3663632463793,94.31877,162
+CA,2025,191,99494,99494,listed,Physicians,"Primary Care, Adult and Child",57.88,61.3663632463793,94.31877,S
+CA,2025,192,99494,99494,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",57.88,61.3663632463793,94.31877,S
+CA,2025,193,99494,99494,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,61.3663632463793,94.31877,S
+CA,2025,194,99426,99426,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",55,56.932182890456886,96.60617,S
+CA,2025,195,99425,99425,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",52.27,54.00825392715517,96.7815,S
+CA,2025,196,99425,99425,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",52.27,54.00825392715517,96.7815,S
+CA,2025,197,99424,99424,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",72.81,73.23846512178447,99.41497,S
+CA,2025,198,99424,99424,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",72.81,73.23846512178447,99.41497,S
+CA,2025,199,99213,99213,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",82.02,82.31438886254308,99.64236,1466
+CA,2025,200,99213,99213,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",82.02,82.31438886254308,99.64236,1466
+CA,2025,201,99213,99213,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,1466
+CA,2025,202,99213,99213,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",82.02,82.31438886254308,99.64236,318
+CA,2025,203,99213,99213,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",82.02,82.31438886254308,99.64236,44
+CA,2025,204,99213,99213,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",82.02,82.31438886254308,99.64236,44
+CA,2025,205,99213,99213,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,44
+CA,2025,206,99213,99213,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,207,99213,99213,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,208,99213,99213,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,209,99213,99213,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,210,99213,99213,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,211,99213,99213,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,212,99213,99213,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,213,99213,99213,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,214,99213,99213,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",82.02,82.31438886254308,99.64236,S
+CA,2025,215,99457,99457,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,216,99457,99457,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,217,99457,99457,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,218,99457,99457,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,219,99457,99457,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,220,99457,99457,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,221,99457,99457,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,222,99457,99457,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,223,99457,99457,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,224,99457,99457,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,225,99457,99457,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,226,99457,99457,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,227,99457,99457,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,228,99457,99457,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,229,99457,99457,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,230,99457,99457,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,231,99457,99457,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",44.84,44.9016785314569,99.86264,S
+CA,2025,232,99483,99483,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",247.09,247.0467356190431,100.01751,38
+CA,2025,233,99483,99483,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,38
+CA,2025,234,99483,99483,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,235,99483,99483,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,236,99483,99483,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,237,99483,99483,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,238,99483,99483,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,239,99483,99483,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,240,99483,99483,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,241,99483,99483,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,242,99483,99483,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",247.09,247.0467356190431,100.01751,S
+CA,2025,243,99212,99212,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",51.66,51.5105185439655,100.2902,329
+CA,2025,244,99212,99212,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",51.66,51.5105185439655,100.2902,329
+CA,2025,245,99212,99212,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,329
+CA,2025,246,99212,99212,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",51.66,51.5105185439655,100.2902,87
+CA,2025,247,99212,99212,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",51.66,51.5105185439655,100.2902,87
+CA,2025,248,99212,99212,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,87
+CA,2025,249,99212,99212,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",51.66,51.5105185439655,100.2902,58
+CA,2025,250,99212,99212,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,251,99212,99212,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,252,99212,99212,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,253,99212,99212,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,254,99212,99212,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,255,99212,99212,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,256,99212,99212,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,257,99212,99212,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,258,99212,99212,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,259,99212,99212,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",51.66,51.5105185439655,100.2902,S
+CA,2025,260,99215,99215,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",162.11,161.36439069531895,100.46207,111
+CA,2025,261,99215,99215,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",162.11,161.36439069531895,100.46207,111
+CA,2025,262,99215,99215,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,111
+CA,2025,263,99215,99215,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",162.11,161.36439069531895,100.46207,75
+CA,2025,264,99215,99215,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",162.11,161.36439069531895,100.46207,73
+CA,2025,265,99215,99215,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",162.11,161.36439069531895,100.46207,73
+CA,2025,266,99215,99215,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,73
+CA,2025,267,99215,99215,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,268,99215,99215,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,269,99215,99215,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,270,99215,99215,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,271,99215,99215,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,272,99215,99215,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,273,99215,99215,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,274,99215,99215,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,275,99215,99215,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,276,99215,99215,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",162.11,161.36439069531895,100.46207,S
+CA,2025,277,99214,99214,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",115.88,115.31030285066379,100.49406,2313
+CA,2025,278,99214,99214,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",115.88,115.31030285066379,100.49406,2313
+CA,2025,279,99214,99214,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,2313
+CA,2025,280,99214,99214,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",115.88,115.31030285066379,100.49406,410
+CA,2025,281,99214,99214,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",115.88,115.31030285066379,100.49406,365
+CA,2025,282,99214,99214,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",115.88,115.31030285066379,100.49406,365
+CA,2025,283,99214,99214,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,365
+CA,2025,284,99214,99214,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,285,99214,99214,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,286,99214,99214,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,287,99214,99214,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,288,99214,99214,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,289,99214,99214,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,290,99214,99214,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,291,99214,99214,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,292,99214,99214,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,293,99214,99214,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",115.88,115.31030285066379,100.49406,S
+CA,2025,294,99397,99397,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,295,99397,99397,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,296,99397,99397,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,297,99397,99397,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,298,99397,99397,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,299,99397,99397,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,300,99397,99397,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,301,99397,99397,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,302,99397,99397,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,303,99397,99397,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,304,99397,99397,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,305,99397,99397,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,306,99397,99397,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,307,99397,99397,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.51787965611206,100.5328,S
+CA,2025,308,99396,99396,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,309,99396,99396,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,310,99396,99396,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,311,99396,99396,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,312,99396,99396,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,313,99396,99396,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,314,99396,99396,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,315,99396,99396,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,316,99396,99396,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,317,99396,99396,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,318,99396,99396,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.506947283931,100.62153,S
+CA,2025,319,99205,99205,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",197.98,196.57848711347418,100.71295,124
+CA,2025,320,99205,99205,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",197.98,196.57848711347418,100.71295,124
+CA,2025,321,99205,99205,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,124
+CA,2025,322,99205,99205,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",197.98,196.57848711347418,100.71295,28
+CA,2025,323,99205,99205,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",197.98,196.57848711347418,100.71295,28
+CA,2025,324,99205,99205,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,28
+CA,2025,325,99205,99205,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",197.98,196.57848711347418,100.71295,17
+CA,2025,326,99205,99205,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,327,99205,99205,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,328,99205,99205,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,329,99205,99205,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,330,99205,99205,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,331,99205,99205,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,332,99205,99205,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,333,99205,99205,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,334,99205,99205,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,335,99205,99205,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",197.98,196.57848711347418,100.71295,S
+CA,2025,336,99211,99211,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",22,21.83357295817242,100.76225,94
+CA,2025,337,99211,99211,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",22,21.83357295817242,100.76225,94
+CA,2025,338,99211,99211,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,94
+CA,2025,339,99211,99211,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,340,99211,99211,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,341,99211,99211,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,342,99211,99211,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,343,99211,99211,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,344,99211,99211,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,345,99211,99211,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,346,99211,99211,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,347,99211,99211,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,348,99211,99211,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,349,99211,99211,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,350,99211,99211,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,351,99211,99211,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",22,21.83357295817242,100.76225,S
+CA,2025,352,99387,99387,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,353,99387,99387,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,354,99387,99387,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,355,99387,99387,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,356,99387,99387,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,357,99387,99387,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,358,99387,99387,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,359,99387,99387,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,360,99387,99387,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,361,99387,99387,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,362,99387,99387,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,363,99387,99387,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,364,99387,99387,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,365,99387,99387,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57272064415523,100.80872,S
+CA,2025,366,99458,99458,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,367,99458,99458,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,368,99458,99458,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,369,99458,99458,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,370,99458,99458,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,371,99458,99458,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,372,99458,99458,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,373,99458,99458,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,374,99458,99458,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,375,99458,99458,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,376,99458,99458,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,377,99458,99458,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,378,99458,99458,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,379,99458,99458,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,380,99458,99458,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,381,99458,99458,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,382,99458,99458,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,35.48012964970689,100.87336,S
+CA,2025,383,99386,99386,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",135.01,133.76939690862065,100.92742,15
+CA,2025,384,99386,99386,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",135.01,133.76939690862065,100.92742,15
+CA,2025,385,99386,99386,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,15
+CA,2025,386,99386,99386,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,387,99386,99386,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,388,99386,99386,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,389,99386,99386,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,390,99386,99386,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,391,99386,99386,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,392,99386,99386,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,393,99386,99386,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,394,99386,99386,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,395,99386,99386,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,396,99386,99386,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,397,99386,99386,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,398,99386,99386,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,399,99386,99386,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",135.01,133.76939690862065,100.92742,S
+CA,2025,400,99439,99439,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,401,99439,99439,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,402,99439,99439,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,403,99439,99439,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,404,99439,99439,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,405,99439,99439,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,406,99439,99439,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,407,99439,99439,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,408,99439,99439,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,409,99439,99439,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,410,99439,99439,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,411,99439,99439,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,412,99439,99439,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,413,99439,99439,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58283769731034,100.95617,S
+CA,2025,414,99203,99203,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",101.27,100.21123884599135,101.05653,1131
+CA,2025,415,99203,99203,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",101.27,100.21123884599135,101.05653,1131
+CA,2025,416,99203,99203,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,1131
+CA,2025,417,99203,99203,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",101.27,100.21123884599135,101.05653,137
+CA,2025,418,99203,99203,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",101.27,100.21123884599135,101.05653,137
+CA,2025,419,99203,99203,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,137
+CA,2025,420,99203,99203,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",101.27,100.21123884599135,101.05653,71
+CA,2025,421,99203,99203,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,422,99203,99203,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,423,99203,99203,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,424,99203,99203,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,425,99203,99203,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,426,99203,99203,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,427,99203,99203,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,428,99203,99203,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,429,99203,99203,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,430,99203,99203,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",101.27,100.21123884599135,101.05653,S
+CA,2025,431,99490,99490,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,432,99490,99490,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,433,99490,99490,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,434,99490,99490,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,435,99490,99490,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,436,99490,99490,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,437,99490,99490,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,438,99490,99490,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,439,99490,99490,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,440,99490,99490,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,441,99490,99490,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63265890676725,101.43322,S
+CA,2025,442,99204,99204,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",151.9,149.333184751888,101.71885,2498
+CA,2025,443,99204,99204,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",151.9,149.333184751888,101.71885,2498
+CA,2025,444,99204,99204,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,2498
+CA,2025,445,99204,99204,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",151.9,149.333184751888,101.71885,821
+CA,2025,446,99204,99204,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",151.9,149.333184751888,101.71885,821
+CA,2025,447,99204,99204,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,821
+CA,2025,448,99204,99204,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",151.9,149.333184751888,101.71885,60
+CA,2025,449,99204,99204,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,450,99204,99204,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,451,99204,99204,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,452,99204,99204,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,453,99204,99204,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,454,99204,99204,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,455,99204,99204,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,456,99204,99204,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,457,99204,99204,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,458,99204,99204,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",151.9,149.333184751888,101.71885,S
+CA,2025,459,99491,99491,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,460,99491,99491,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,461,99491,99491,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,462,99491,99491,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,463,99491,99491,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,464,99491,99491,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,465,99491,99491,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,466,99491,99491,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,467,99491,99491,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,468,99491,99491,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,469,99491,99491,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,470,99491,99491,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,471,99491,99491,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,472,99491,99491,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,473,99491,99491,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,474,99491,99491,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,475,99491,99491,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",76.24,74.67065492903447,102.10169,S
+CA,2025,476,99437,99437,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,477,99437,99437,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,478,99437,99437,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,479,99437,99437,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,480,99437,99437,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,481,99437,99437,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,482,99437,99437,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,483,99437,99437,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,484,99437,99437,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,485,99437,99437,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,486,99437,99437,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,487,99437,99437,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,488,99437,99437,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,489,99437,99437,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,490,99437,99437,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,491,99437,99437,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,492,99437,99437,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,52.70872994346551,102.20318,S
+CA,2025,493,99497,99497,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",74.32,72.07160696165515,103.11967,45
+CA,2025,494,99497,99497,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",74.32,72.07160696165515,103.11967,S
+CA,2025,495,99498,99498,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",63.94,61.76115060578446,103.52786,11
+CA,2025,496,99498,99498,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",63.94,61.76115060578446,103.52786,S
+CA,2025,497,99407,99407,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",24.78,23.91121096110345,103.6334,340
+CA,2025,498,99407,99407,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",24.78,23.91121096110345,103.6334,340
+CA,2025,499,99407,99407,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,340
+CA,2025,500,99407,99407,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,501,99407,99407,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,502,99407,99407,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,503,99407,99407,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,504,99407,99407,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,505,99407,99407,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,506,99407,99407,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,507,99407,99407,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,508,99407,99407,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,509,99407,99407,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91121096110345,103.6334,S
+CA,2025,510,99492,99492,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,511,99492,99492,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,512,99492,99492,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,513,99492,99492,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,514,99492,99492,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,515,99492,99492,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,516,99492,99492,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,517,99492,99492,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,518,99492,99492,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,519,99492,99492,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,520,99492,99492,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,521,99492,99492,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,522,99492,99492,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,523,99492,99492,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,524,99492,99492,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,525,99492,99492,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,526,99492,99492,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",141.26,135.95514528002582,103.90192,S
+CA,2025,527,99382,99382,listed,Physicians Group,"Primary Care, Adult and Child",127.13,121.7639153558621,104.40696,2947
+CA,2025,528,99382,99382,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",127.13,121.7639153558621,104.40696,2947
+CA,2025,529,99382,99382,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,121.7639153558621,104.40696,2947
+CA,2025,530,99382,99382,listed,Physicians,"Primary Care, Adult and Child",127.13,121.7639153558621,104.40696,1235
+CA,2025,531,99382,99382,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",127.13,121.7639153558621,104.40696,1235
+CA,2025,532,99382,99382,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,121.7639153558621,104.40696,1235
+CA,2025,533,99383,99383,listed,Physicians Group,"Primary Care, Adult and Child",131.83,126.24960528224138,104.42013,4019
+CA,2025,534,99383,99383,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",131.83,126.24960528224138,104.42013,4019
+CA,2025,535,99383,99383,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,126.24960528224138,104.42013,4019
+CA,2025,536,99383,99383,listed,Physicians,"Primary Care, Adult and Child",131.83,126.24960528224138,104.42013,1606
+CA,2025,537,99383,99383,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",131.83,126.24960528224138,104.42013,1606
+CA,2025,538,99383,99383,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,126.24960528224138,104.42013,1606
+CA,2025,539,99393,99393,listed,Physicians Group,"Primary Care, Adult and Child",115.85,110.79600913741382,104.56153,7807
+CA,2025,540,99393,99393,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",115.85,110.79600913741382,104.56153,7807
+CA,2025,541,99393,99393,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,110.79600913741382,104.56153,7807
+CA,2025,542,99393,99393,listed,Physicians,"Primary Care, Adult and Child",115.85,110.79600913741382,104.56153,3257
+CA,2025,543,99393,99393,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",115.85,110.79600913741382,104.56153,3257
+CA,2025,544,99393,99393,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,110.79600913741382,104.56153,3257
+CA,2025,545,99381,99381,listed,Physicians Group,"Primary Care, Adult and Child",122.33,116.52920318310343,104.97798,11520
+CA,2025,546,99381,99381,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",122.33,116.52920318310343,104.97798,11520
+CA,2025,547,99381,99381,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,116.52920318310343,104.97798,11520
+CA,2025,548,99381,99381,listed,Physicians,"Primary Care, Adult and Child",122.33,116.52920318310343,104.97798,4848
+CA,2025,549,99381,99381,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",122.33,116.52920318310343,104.97798,4848
+CA,2025,550,99381,99381,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,116.52920318310343,104.97798,4848
+CA,2025,551,99493,99493,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,552,99493,99493,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,553,99493,99493,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,554,99493,99493,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,555,99493,99493,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,556,99493,99493,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,557,99493,99493,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,558,99493,99493,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,559,99493,99493,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,560,99493,99493,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,561,99493,99493,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,562,99493,99493,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,563,99493,99493,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,564,99493,99493,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22340728220688,105.0044,S
+CA,2025,565,99395,99395,listed,Physicians Group,"Primary Care, Adult and Child",129.9,123.6993849143103,105.01265,2231
+CA,2025,566,99395,99395,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",129.9,123.6993849143103,105.01265,2231
+CA,2025,567,99395,99395,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,123.6993849143103,105.01265,2231
+CA,2025,568,99395,99395,listed,Physicians,"Primary Care, Adult and Child",129.9,123.6993849143103,105.01265,601
+CA,2025,569,99395,99395,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",129.9,123.6993849143103,105.01265,601
+CA,2025,570,99395,99395,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,123.6993849143103,105.01265,601
+CA,2025,571,99385,99385,listed,Physicians Group,"Primary Care, Adult and Child",144.1,137.2034351962069,105.02652,1489
+CA,2025,572,99385,99385,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",144.1,137.2034351962069,105.02652,1489
+CA,2025,573,99385,99385,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,137.2034351962069,105.02652,1489
+CA,2025,574,99385,99385,listed,Physicians,"Primary Care, Adult and Child",144.1,137.2034351962069,105.02652,446
+CA,2025,575,99385,99385,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",144.1,137.2034351962069,105.02652,446
+CA,2025,576,99385,99385,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,137.2034351962069,105.02652,446
+CA,2025,577,99392,99392,listed,Physicians Group,"Primary Care, Adult and Child",116.39,110.79600913741382,105.04891,9421
+CA,2025,578,99392,99392,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",116.39,110.79600913741382,105.04891,9421
+CA,2025,579,99392,99392,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,110.79600913741382,105.04891,9421
+CA,2025,580,99392,99392,listed,Physicians,"Primary Care, Adult and Child",116.39,110.79600913741382,105.04891,3056
+CA,2025,581,99392,99392,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",116.39,110.79600913741382,105.04891,3056
+CA,2025,582,99392,99392,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,110.79600913741382,105.04891,3056
+CA,2025,583,99391,99391,listed,Physicians Group,"Primary Care, Adult and Child",109.69,104.36077334810344,105.10654,32078
+CA,2025,584,99391,99391,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",109.69,104.36077334810344,105.10654,32078
+CA,2025,585,99391,99391,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,104.36077334810344,105.10654,32078
+CA,2025,586,99391,99391,listed,Physicians,"Primary Care, Adult and Child",109.69,104.36077334810344,105.10654,9943
+CA,2025,587,99391,99391,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",109.69,104.36077334810344,105.10654,9943
+CA,2025,588,99391,99391,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,104.36077334810344,105.10654,9943
+CA,2025,589,99394,99394,listed,Physicians Group,"Primary Care, Adult and Child",126.83,120.51641123655175,105.23878,6852
+CA,2025,590,99394,99394,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",126.83,120.51641123655175,105.23878,6852
+CA,2025,591,99394,99394,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,120.51641123655175,105.23878,6852
+CA,2025,592,99394,99394,listed,Physicians,"Primary Care, Adult and Child",126.83,120.51641123655175,105.23878,2783
+CA,2025,593,99394,99394,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",126.83,120.51641123655175,105.23878,2783
+CA,2025,594,99394,99394,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,120.51641123655175,105.23878,2783
+CA,2025,595,99384,99384,listed,Physicians Group,"Primary Care, Adult and Child",148.78,141.02131489913793,105.50178,3249
+CA,2025,596,99384,99384,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",148.78,141.02131489913793,105.50178,3249
+CA,2025,597,99384,99384,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,141.02131489913793,105.50178,3249
+CA,2025,598,99384,99384,listed,Physicians,"Primary Care, Adult and Child",148.78,141.02131489913793,105.50178,1337
+CA,2025,599,99384,99384,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",148.78,141.02131489913793,105.50178,1337
+CA,2025,600,99384,99384,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,141.02131489913793,105.50178,1337
+CA,2025,601,99406,99406,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,602,99406,99406,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,603,99406,99406,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,604,99406,99406,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,605,99406,99406,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,606,99406,99406,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,607,99406,99406,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,608,99406,99406,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,609,99406,99406,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,610,99406,99406,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,611,99406,99406,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,612,99406,99406,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,613,99406,99406,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,614,99406,99406,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.646429123353446,105.72154,S
+CA,2025,615,99202,99202,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",69.3,65.17265230604309,106.33294,258
+CA,2025,616,99202,99202,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",69.3,65.17265230604309,106.33294,258
+CA,2025,617,99202,99202,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,258
+CA,2025,618,99202,99202,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",69.3,65.17265230604309,106.33294,93
+CA,2025,619,99202,99202,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",69.3,65.17265230604309,106.33294,93
+CA,2025,620,99202,99202,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,93
+CA,2025,621,99202,99202,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",69.3,65.17265230604309,106.33294,17
+CA,2025,622,99202,99202,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,623,99202,99202,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,624,99202,99202,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,625,99202,99202,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,626,99202,99202,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,627,99202,99202,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,628,99202,99202,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,629,99202,99202,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,630,99202,99202,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,631,99202,99202,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",69.3,65.17265230604309,106.33294,S
+CA,2025,632,99451,99451,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,633,99451,99451,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,634,99451,99451,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,635,99451,99451,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,636,99451,99451,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,637,99451,99451,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,638,99451,99451,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,639,99451,99451,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,640,99451,99451,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,641,99451,99451,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,642,99451,99451,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,643,99451,99451,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,644,99451,99451,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,645,99451,99451,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,646,99451,99451,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,647,99451,99451,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,648,99451,99451,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",31.8,29.587597860413798,107.47746,S
+CA,2025,649,99494,99494,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,650,99494,99494,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,651,99494,99494,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,652,99494,99494,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,653,99494,99494,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,654,99494,99494,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,655,99494,99494,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,656,99494,99494,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,657,99494,99494,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,658,99494,99494,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,659,99494,99494,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,660,99494,99494,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,661,99494,99494,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,662,99494,99494,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16140875942241,110.96326,S
+CA,2025,663,99454,99454,listed,Physicians Group,"Primary Care, Adult and Child",58.92,50.635512257068974,116.36102,562
+CA,2025,664,99454,99454,listed,Physicians Group,"Obstetrics and Gynecological, Adult and Child",58.92,50.635512257068974,116.36102,562
+CA,2025,665,99454,99454,listed,Physicians Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,50.635512257068974,116.36102,562
+CA,2025,666,99454,99454,listed,Physicians,"Primary Care, Adult and Child",58.92,50.635512257068974,116.36102,36
+CA,2025,667,99454,99454,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",58.92,50.635512257068974,116.36102,36
+CA,2025,668,99454,99454,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,50.635512257068974,116.36102,36
+CA,2025,669,99382,99382,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",127.13,103.49932805248278,122.83172,16
+CA,2025,670,99382,99382,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",127.13,103.49932805248278,122.83172,16
+CA,2025,671,99382,99382,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,16
+CA,2025,672,99382,99382,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,673,99382,99382,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,674,99382,99382,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,675,99382,99382,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,676,99382,99382,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,677,99382,99382,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,678,99382,99382,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,679,99382,99382,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,680,99382,99382,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,681,99382,99382,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,682,99382,99382,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,683,99382,99382,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,684,99382,99382,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",127.13,103.49932805248278,122.83172,S
+CA,2025,685,99383,99383,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",131.83,107.31216448990517,122.84721,21
+CA,2025,686,99383,99383,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",131.83,107.31216448990517,122.84721,21
+CA,2025,687,99383,99383,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,21
+CA,2025,688,99383,99383,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,689,99383,99383,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,690,99383,99383,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,691,99383,99383,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,692,99383,99383,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,693,99383,99383,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,694,99383,99383,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,695,99383,99383,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,696,99383,99383,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,697,99383,99383,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,698,99383,99383,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,699,99383,99383,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,700,99383,99383,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,701,99383,99383,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",131.83,107.31216448990517,122.84721,S
+CA,2025,702,99393,99393,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",115.85,94.17660776680174,123.01356,73
+CA,2025,703,99393,99393,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",115.85,94.17660776680174,123.01356,73
+CA,2025,704,99393,99393,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,73
+CA,2025,705,99393,99393,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,706,99393,99393,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,707,99393,99393,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,708,99393,99393,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,709,99393,99393,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,710,99393,99393,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,711,99393,99393,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,712,99393,99393,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,713,99393,99393,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,714,99393,99393,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,715,99393,99393,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,716,99393,99393,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,717,99393,99393,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",115.85,94.17660776680174,123.01356,S
+CA,2025,718,99381,99381,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",122.33,99.04982270563792,123.5035,64
+CA,2025,719,99381,99381,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",122.33,99.04982270563792,123.5035,64
+CA,2025,720,99381,99381,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,64
+CA,2025,721,99381,99381,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,722,99381,99381,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,723,99381,99381,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,724,99381,99381,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,725,99381,99381,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,726,99381,99381,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,727,99381,99381,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,728,99381,99381,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,729,99381,99381,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,730,99381,99381,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,731,99381,99381,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,732,99381,99381,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,733,99381,99381,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",122.33,99.04982270563792,123.5035,S
+CA,2025,734,99395,99395,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",129.9,105.14447717716375,123.54429,23
+CA,2025,735,99395,99395,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",129.9,105.14447717716375,123.54429,23
+CA,2025,736,99395,99395,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,23
+CA,2025,737,99395,99395,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,738,99395,99395,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,739,99395,99395,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,740,99395,99395,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,741,99395,99395,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,742,99395,99395,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,743,99395,99395,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,744,99395,99395,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,745,99395,99395,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,746,99395,99395,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14447717716375,123.54429,S
+CA,2025,747,99385,99385,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",144.1,116.62291991677586,123.56062,20
+CA,2025,748,99385,99385,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",144.1,116.62291991677586,123.56062,20
+CA,2025,749,99385,99385,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,20
+CA,2025,750,99385,99385,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,751,99385,99385,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,752,99385,99385,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,753,99385,99385,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,754,99385,99385,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,755,99385,99385,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,756,99385,99385,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,757,99385,99385,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,758,99385,99385,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,759,99385,99385,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,760,99385,99385,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62291991677586,123.56062,S
+CA,2025,761,99392,99392,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",116.39,94.17660776680174,123.58695,80
+CA,2025,762,99392,99392,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",116.39,94.17660776680174,123.58695,80
+CA,2025,763,99392,99392,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,80
+CA,2025,764,99392,99392,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,765,99392,99392,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,766,99392,99392,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,767,99392,99392,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,768,99392,99392,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,769,99392,99392,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,770,99392,99392,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,771,99392,99392,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,772,99392,99392,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,773,99392,99392,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,774,99392,99392,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,775,99392,99392,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,776,99392,99392,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",116.39,94.17660776680174,123.58695,S
+CA,2025,777,99391,99391,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",109.69,88.70665734588792,123.65476,385
+CA,2025,778,99391,99391,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",109.69,88.70665734588792,123.65476,385
+CA,2025,779,99391,99391,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,385
+CA,2025,780,99391,99391,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",109.69,88.70665734588792,123.65476,32
+CA,2025,781,99391,99391,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,782,99391,99391,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,783,99391,99391,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,784,99391,99391,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,785,99391,99391,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,786,99391,99391,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,787,99391,99391,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,788,99391,99391,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,789,99391,99391,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,790,99391,99391,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,791,99391,99391,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,792,99391,99391,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,793,99391,99391,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",109.69,88.70665734588792,123.65476,S
+CA,2025,794,99394,99394,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",126.83,102.43894955106899,123.81033,52
+CA,2025,795,99394,99394,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",126.83,102.43894955106899,123.81033,52
+CA,2025,796,99394,99394,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,52
+CA,2025,797,99394,99394,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,798,99394,99394,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,799,99394,99394,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,800,99394,99394,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,801,99394,99394,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,802,99394,99394,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,803,99394,99394,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,804,99394,99394,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,805,99394,99394,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,806,99394,99394,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.43894955106899,123.81033,S
+CA,2025,807,99384,99384,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",148.78,119.86811766426725,124.11974,28
+CA,2025,808,99384,99384,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",148.78,119.86811766426725,124.11974,28
+CA,2025,809,99384,99384,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,28
+CA,2025,810,99384,99384,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,811,99384,99384,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,812,99384,99384,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,813,99384,99384,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,814,99384,99384,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,815,99384,99384,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,816,99384,99384,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,817,99384,99384,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,818,99384,99384,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,819,99384,99384,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,820,99384,99384,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,821,99384,99384,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,822,99384,99384,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,823,99384,99384,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",148.78,119.86811766426725,124.11974,S
+CA,2025,824,99454,99454,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,825,99454,99454,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,826,99454,99454,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,827,99454,99454,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,828,99454,99454,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,829,99454,99454,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,830,99454,99454,listed,Doula Individual Provider,"Obstetrics and Gynecological, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,831,99454,99454,listed,Doula Group Provider,"Obstetrics and Gynecological, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,832,99454,99454,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,833,99454,99454,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,834,99454,99454,listed,Psychologists,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,835,99454,99454,listed,Licensed Clinical Social Worker Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,836,99454,99454,listed,Licensed Clinical Social Worker Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,837,99454,99454,listed,Marriage And Family Therapist Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,838,99454,99454,listed,Marriage And Family Therapist Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,839,99454,99454,listed,Licensed Professional Clinical Counselor - Individual,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,840,99454,99454,listed,Licensed Professional Clinical Counselor - Group,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",58.92,43.04018541850863,136.89532,S
+CA,2025,841,99427,99427,listed,Physicians Group,"Primary Care, Adult and Child",42.68,55.4,77.0,S
+CA,2025,842,99427,99427,listed,Physicians,"Primary Care, Adult and Child",42.68,55.4,77.0,S
+CA,2025,843,99426,99426,listed,Physicians,"Primary Care, Adult and Child",55,66.98,82.1,S
+CA,2025,844,99425,99425,listed,Physicians,"Primary Care, Adult and Child",52.27,63.54,82.3,S
+CA,2025,845,99424,99424,listed,Physicians,"Primary Care, Adult and Child",72.81,86.16,84.5,S
+CA,2025,846,99458,99458,listed,Physicians,"Primary Care, Adult and Child",35.79,41.74,85.7,18
+CA,2025,847,99458,99458,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",35.79,41.74,85.7,18
+CA,2025,848,99458,99458,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",35.79,41.74,85.7,18
+CA,2025,849,99439,99439,listed,Physicians,"Primary Care, Adult and Child",42.99,50.1,85.8,S
+CA,2025,850,99439,99439,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",42.99,50.1,85.8,S
+CA,2025,851,99439,99439,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,50.1,85.8,S
+CA,2025,852,99437,99437,listed,Physicians,"Primary Care, Adult and Child",53.87,62.01,86.9,S
+CA,2025,853,99437,99437,listed,Physicians,"Obstetrics and Gynecological, Adult and Child",53.87,62.01,86.9,S
+CA,2025,854,99437,99437,listed,Physicians,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",53.87,62.01,86.9,S
+CA,2025,855,99426,99426,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",55,56.93,96.6,S
+CA,2025,856,99213,99213,listed,Licensed Midwives,"Obstetrics and Gynecological, Adult and Child",82.02,82.31,99.6,S
+CA,2025,857,99397,99397,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",121.16,120.52,100.5,S
+CA,2025,858,99397,99397,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",121.16,120.52,100.5,S
+CA,2025,859,99397,99397,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",121.16,120.52,100.5,S
+CA,2025,860,99396,99396,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",112.2,111.51,100.6,S
+CA,2025,861,99396,99396,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",112.2,111.51,100.6,S
+CA,2025,862,99396,99396,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.51,100.6,S
+CA,2025,863,99396,99396,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",112.2,111.51,100.6,S
+CA,2025,864,99396,99396,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",112.2,111.51,100.6,S
+CA,2025,865,99396,99396,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",112.2,111.51,100.6,S
+CA,2025,866,99211,99211,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",22,21.83,100.8,S
+CA,2025,867,99387,99387,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",146.75,145.57,100.8,S
+CA,2025,868,99387,99387,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",146.75,145.57,100.8,S
+CA,2025,869,99387,99387,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",146.75,145.57,100.8,S
+CA,2025,870,99439,99439,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",42.99,42.58,101.0,S
+CA,2025,871,99439,99439,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",42.99,42.58,101.0,S
+CA,2025,872,99439,99439,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",42.99,42.58,101.0,S
+CA,2025,873,99490,99490,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",56.43,55.63,101.4,S
+CA,2025,874,99490,99490,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",56.43,55.63,101.4,S
+CA,2025,875,99490,99490,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63,101.4,S
+CA,2025,876,99490,99490,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",56.43,55.63,101.4,S
+CA,2025,877,99490,99490,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",56.43,55.63,101.4,S
+CA,2025,878,99490,99490,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",56.43,55.63,101.4,S
+CA,2025,879,99407,99407,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",24.78,23.91,103.6,S
+CA,2025,880,99407,99407,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",24.78,23.91,103.6,S
+CA,2025,881,99407,99407,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",24.78,23.91,103.6,S
+CA,2025,882,99407,99407,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",24.78,23.91,103.6,S
+CA,2025,883,99493,99493,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",129.39,123.22,105.0,S
+CA,2025,884,99493,99493,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",129.39,123.22,105.0,S
+CA,2025,885,99493,99493,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.39,123.22,105.0,S
+CA,2025,886,99406,99406,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",13.37,12.65,105.7,11
+CA,2025,887,99406,99406,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",13.37,12.65,105.7,11
+CA,2025,888,99406,99406,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",13.37,12.65,105.7,11
+CA,2025,889,99494,99494,listed,Group Certified Nurse Practitioner,"Primary Care, Adult and Child",57.88,52.16,111.0,S
+CA,2025,890,99494,99494,listed,Group Certified Nurse Practitioner,"Obstetrics and Gynecological, Adult and Child",57.88,52.16,111.0,S
+CA,2025,891,99494,99494,listed,Group Certified Nurse Practitioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",57.88,52.16,111.0,S
+CA,2025,892,99382,99382,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",127.13,103.5,122.8,S
+CA,2025,893,99393,99393,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",115.85,94.18,123.0,S
+CA,2025,894,99381,99381,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",122.33,99.05,123.5,S
+CA,2025,895,99395,99395,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",129.9,105.14,123.5,S
+CA,2025,896,99395,99395,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",129.9,105.14,123.5,S
+CA,2025,897,99395,99395,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",129.9,105.14,123.5,S
+CA,2025,898,99395,99395,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",129.9,105.14,123.5,S
+CA,2025,899,99385,99385,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",144.1,116.62,123.6,S
+CA,2025,900,99385,99385,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",144.1,116.62,123.6,S
+CA,2025,901,99385,99385,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",144.1,116.62,123.6,S
+CA,2025,902,99392,99392,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",116.39,94.18,123.6,S
+CA,2025,903,99394,99394,listed,Certified Nurse Midwife,"Obstetrics and Gynecological, Adult and Child",126.83,102.44,123.8,S
+CA,2025,904,99394,99394,listed,Certified Nurse Practioner,"Primary Care, Adult and Child",126.83,102.44,123.8,S
+CA,2025,905,99394,99394,listed,Certified Nurse Practioner,"Obstetrics and Gynecological, Adult and Child",126.83,102.44,123.8,S
+CA,2025,906,99394,99394,listed,Certified Nurse Practioner,"Outpatient Mental Health and Substance Use Disorder, Adult and Child",126.83,102.44,123.8,S
+DC,2026,page 1,99202,99202,listed,Nurse Practitioner,Obstetrics and Gynecological,67.62,84.53,94,
+DC,2026,page 1,99202,99202,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",108.77,84.53,151,
+DC,2026,page 1,99203,99203,listed,Nurse Practitioner,Obstetrics and Gynecological,105.22,131.52,94,
+DC,2026,page 1,99203,99203,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",105.22,131.52,94,
+DC,2026,page 1,99203,99203,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",182.93,131.52,164,
+DC,2026,page 1,99204,99204,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",158.11,197.64,94,
+DC,2026,page 1,99204,99204,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",257.08,197.64,153,
+DC,2026,page 1,99205,99205,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",210.95,263.69,94,
+DC,2026,page 1,99205,99205,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",331.24,263.69,148,
+DC,2026,page 2,99211,99211,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",24.72,27.96,104,
+DC,2026,page 2,99212,99212,listed,Nurse Practitioner,High Risk Population,96.77,67.01,170,
+DC,2026,page 2,99212,99212,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",53.61,67.01,94,
+DC,2026,page 2,99212,99212,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",71.68,67.01,126,
+DC,2026,page 2,99213,99213,listed,Nurse Practitioner,High Risk Population,163.52,106.56,181,
+DC,2026,page 2,99213,99213,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",85.25,106.56,94,
+DC,2026,page 2,99213,99213,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",121.13,106.56,134,
+DC,2026,page 2,99214,99214,listed,Nurse Practitioner,Primary Care,121.19,151.49,94,
+DC,2026,page 2,99214,99214,listed,Nurse Practitioner,High Risk Population,230.27,151.49,179,
+DC,2026,page 2,99214,99214,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",121.19,151.49,94,
+DC,2026,page 2,99214,99214,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",170.57,151.49,132,
+DC,2026,page 3,99215,99215,listed,Nurse Practitioner,High Risk Population,313.70,214.58,172,
+DC,2026,page 3,99215,99215,listed,Nurse Practitioner,"Outpatient MH/SUD, non-certified",171.66,214.58,94,
+DC,2026,page 3,99215,99215,listed,Nurse Practitioner,"Outpatient MH/SUD, DBH certified",232.37,214.58,127,

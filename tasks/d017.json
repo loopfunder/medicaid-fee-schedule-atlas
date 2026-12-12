@@ -1,0 +1,43 @@
+{
+  "id": "d017",
+  "title": "DC · Trace the range for 99204",
+  "question": "Which reported percentages bound the selected DC rows for 99204?",
+  "method": "Use the normalized code including all provider and age groups in this extract. Count rows above 100% strictly. Take the minimum and maximum reported percentage. Report ratios as integer basis points (100 per percentage point), rounding half up only at the end.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "lines",
+      "unit": "count",
+      "label": "Numeric rows"
+    },
+    {
+      "key": "above",
+      "unit": "count",
+      "label": "Above 100%"
+    },
+    {
+      "key": "low_bp",
+      "unit": "count",
+      "label": "Lowest, basis points"
+    },
+    {
+      "key": "high_bp",
+      "unit": "count",
+      "label": "Highest, basis points"
+    }
+  ],
+  "sources": [
+    {
+      "label": "DC DHCF · comparative rates",
+      "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/page_content/attachments/Comparative%20Payment%20Rate%20Analysis%20of%20Evaluatuion%20and%20Management%20%28EM%29%20Services.xlsx%207.2.pdf#page=1",
+      "locator": "PDF pages 1–3, nurse practitioner lines with numeric amounts.",
+      "sha256": "cf6becd1ceef64b34a0c8ec1c893e7437fe8cfb3e7ac00a78f0980bb3a16169b"
+    },
+    {
+      "label": "CMS · access rule companion guide",
+      "url": "https://www.medicaid.gov/medicaid/access-care/downloads/ffs-prov-final-rule-guidance.pdf#page=32",
+      "locator": "PDF page 32, steps 12 and 13.",
+      "sha256": "5e36845739b73b1277352f6797a1fb40a3555a21b9c0de6c06811af403a3562b"
+    }
+  ]
+}

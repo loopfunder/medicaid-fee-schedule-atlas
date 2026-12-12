@@ -1,0 +1,16 @@
+<svg viewBox="0 0 420 310" xmlns="http://www.w3.org/2000/svg">
+  <defs><pattern id="citygrid" width="17" height="15" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.4" fill="#fda45f"/></pattern></defs>
+  <circle cx="216" cy="146" r="141" fill="url(#citygrid)"/>
+  <g transform="rotate(11 200 130)">
+    <path d="M161 24H340V263L320 248L300 263L280 248L260 263L240 248L220 263L200 248L180 263L161 248Z" fill="#fff7da" stroke="#582716" stroke-linejoin="round" stroke-width="6"/>
+    <path d="M185 47H318M185 78H236M267 78H318M185 101H236M267 101H318M185 124H236M267 124H318M185 147H236M267 147H318M185 178H318M246 201H318" stroke="#8a4431" stroke-width="6"/>
+    <path d="M251 113H323V135H251Z" fill="#ffbc5b" style="mix-blend-mode:multiply"/>
+  </g>
+  <g transform="rotate(-11 161 191)">
+    <rect x="44" y="123" width="237" height="149" rx="14" fill="#ffcb76" stroke="#522517" stroke-width="6"/>
+    <path d="M47 153H277V179H47Z" fill="#703624"/>
+    <path d="M70 202H127M69 226H190" stroke="#703624" stroke-width="8"/>
+    <circle cx="228" cy="222" r="22" fill="#fff2d4"/>
+    <circle cx="245" cy="222" r="22" fill="#b75432" opacity=".9"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "id": "d001",
+  "title": "Texas · Which rates cross 100%?",
+  "question": "How many Texas rows above Medicare carry the comparable-benefit footnote?",
+  "method": "Use all TX rows with a numeric comparison. Count values strictly above 100%, separating codes marked ¹ from the rest. Take the highest reported percentage. Report ratios as integer basis points (100 per percentage point), rounding half up only at the end.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "numeric",
+      "unit": "count",
+      "label": "Numeric rows"
+    },
+    {
+      "key": "above",
+      "unit": "count",
+      "label": "Above Medicare"
+    },
+    {
+      "key": "proxies_above",
+      "unit": "count",
+      "label": "Marked above"
+    },
+    {
+      "key": "direct_above",
+      "unit": "count",
+      "label": "Unmarked above"
+    },
+    {
+      "key": "highest_bp",
+      "unit": "count",
+      "label": "Peak, basis points"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Texas HHSC · payment comparison",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/acute-care/2026/7-1-2026-comparative-pmnt-rates-analysis-report.xlsx",
+      "locator": "First sheet, rows 14–16, 21–132 and footnote 1 at row 133. B code, G provider, H–I ages, L–O fees, ratio and volume.",
+      "sha256": "d676b3b90f6a2686d92afdf7d3d25018d93537d3887ee79377f25ac5ae77748e"
+    }
+  ]
+}

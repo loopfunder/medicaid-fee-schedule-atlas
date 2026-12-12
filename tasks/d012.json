@@ -1,0 +1,37 @@
+{
+  "id": "d012",
+  "title": "TX · Trace the range for 99483",
+  "question": "Which reported percentages bound the selected TX rows for 99483?",
+  "method": "Use the normalized code including all provider and age groups in this extract. Count rows above 100% strictly. Take the minimum and maximum reported percentage. Report ratios as integer basis points (100 per percentage point), rounding half up only at the end.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "lines",
+      "unit": "count",
+      "label": "Numeric rows"
+    },
+    {
+      "key": "above",
+      "unit": "count",
+      "label": "Above 100%"
+    },
+    {
+      "key": "low_bp",
+      "unit": "count",
+      "label": "Lowest, basis points"
+    },
+    {
+      "key": "high_bp",
+      "unit": "count",
+      "label": "Highest, basis points"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Texas HHSC · payment comparison",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/acute-care/2026/7-1-2026-comparative-pmnt-rates-analysis-report.xlsx",
+      "locator": "First sheet, rows 14–16, 21–132 and footnote 1 at row 133. B code, G provider, H–I ages, L–O fees, ratio and volume.",
+      "sha256": "d676b3b90f6a2686d92afdf7d3d25018d93537d3887ee79377f25ac5ae77748e"
+    }
+  ]
+}

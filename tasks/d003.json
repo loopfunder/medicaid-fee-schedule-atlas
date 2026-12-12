@@ -1,0 +1,37 @@
+{
+  "id": "d003",
+  "title": "Texas · Same code, two age bands",
+  "question": "What changes between unmodified physician rows 45 and 46 for 99213?",
+  "method": "Convert each fee to cents. Subtract the age 21+ amount from the age 0–20 amount. Count distinct displayed Medicare amounts.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "young_cents",
+      "unit": "cents",
+      "label": "Ages 0–20"
+    },
+    {
+      "key": "adult_cents",
+      "unit": "cents",
+      "label": "Ages 21+"
+    },
+    {
+      "key": "gap_cents",
+      "unit": "cents",
+      "label": "Difference"
+    },
+    {
+      "key": "denominators",
+      "unit": "count",
+      "label": "Medicare values"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Texas HHSC · payment comparison",
+      "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/acute-care/2026/7-1-2026-comparative-pmnt-rates-analysis-report.xlsx",
+      "locator": "First sheet, rows 14–16, 21–132 and footnote 1 at row 133. B code, G provider, H–I ages, L–O fees, ratio and volume.",
+      "sha256": "d676b3b90f6a2686d92afdf7d3d25018d93537d3887ee79377f25ac5ae77748e"
+    }
+  ]
+}

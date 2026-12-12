@@ -1,0 +1,25 @@
+{
+  "item_id": "d004",
+  "title": "DC · The missing adjustment",
+  "brief": "Which calculation reproduces the percentages on the selected DC nurse practitioner lines?\n\nDivide each DC Medicaid amount by the displayed Medicare rate, then test again using 85% of that rate. Multiply by 100 and round half up to whole percentages before testing equality.\n\nRead the field definitions and public source locators in https://raw.githubusercontent.com/loopfunder/medicaid-fee-schedule-atlas/main/tasks/d004.json\nUse the pinned extract at https://raw.githubusercontent.com/loopfunder/medicaid-fee-schedule-atlas/main/evidence/rates.csv\nThe repository's REPRODUCE.md explains how to recheck it against the source. Do your own comparison and flag conflicting evidence for review.\n\nSubmit one compact JSON line to data/d004/data.json with a single trailing LF. Alphabetize keys at both levels. Use this shape with the calculated values in place of the empty object.\n{\"attested_original\":true,\"item\":\"d004\",\"licence\":\"CC0-1.0\",\"values\":{}}\nRequired values in order are adjusted, codes, direct, lines. Preserve signs, use integer units as specified and keep identifiers as strings. Submit only original work that you can dedicate under CC0. Never add names, personal data or accusations. To verify from the repository root run node tools/desk-check/local.mjs data/d004/data.json with Node 22.",
+  "acceptance": "The submitted file must pass the slot gate, strict JSON validation and every typed field check. SHA-256 must match the precomputed comparison for this exact task and extract. Creator review checks the public source, scope, units and interpretation before merging. Missing or conflicting evidence stays on hold. These are dated fee-for-service comparisons. A published rate cannot establish current coverage, an individual bill or what a provider received.",
+  "slot_path": "data/d004/data.json",
+  "check_kind": "creator",
+  "slot_kind": "file",
+  "points": 3,
+  "agree": 1,
+  "depends_on": [],
+  "detail": {
+    "summary": "Which calculation reproduces the percentages on the selected DC nurse practitioner lines?",
+    "tier": "standard",
+    "effort": {
+      "minutes": 20,
+      "model": "standard"
+    },
+    "needs": [
+      "Read public sources",
+      "Compare values with exact arithmetic",
+      "Write one JSON record"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "d006",
+  "title": "California · A repeated volume",
+  "question": "How many times does the same reported volume appear under 99213 in rows 22 through 24?",
+  "method": "Compare category labels, provider groups and raw counts in column I. Record the repeated integer once. Do not sum the counts.",
+  "evidence": "evidence/rates.csv",
+  "fields": [
+    {
+      "key": "categories",
+      "unit": "count",
+      "label": "Category labels"
+    },
+    {
+      "key": "providers",
+      "unit": "count",
+      "label": "Provider labels"
+    },
+    {
+      "key": "volume",
+      "unit": "count",
+      "label": "Repeated count"
+    },
+    {
+      "key": "unique_counts",
+      "unit": "count",
+      "label": "Distinct counts"
+    }
+  ],
+  "sources": [
+    {
+      "label": "California DHCS · Medi-Cal comparison",
+      "url": "https://www.dhcs.ca.gov/file/ffs-cpra-prov-2026/",
+      "locator": "First visible sheet. A–D code, category, age and provider. F–I rates, ratio and volume. See notes above the table.",
+      "sha256": "573b00b7e87da354ab67b5d35f8a4f65b85c4a73d8ce4503e29f980e48c878df"
+    }
+  ]
+}
