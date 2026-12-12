@@ -1,0 +1,4 @@
+{
+  "finding": "Direct division misses all 23 published percentages. Applying the 85% Medicare factor described by CMS reproduces all 23.",
+  "limit": "This is a test of the selected 2026 DC rows. Other schedules may already include the provider adjustment."
+}

@@ -1,0 +1,4 @@
+{
+  "finding": "Three service categories each show 152,792 under the same provider label and code. Adding these rows would produce 458,376.",
+  "limit": "These rows alone cannot establish three distinct populations or the number of unique patients."
+}

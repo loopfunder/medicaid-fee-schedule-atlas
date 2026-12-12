@@ -1,3 +1,4 @@
+import {sourceTable,filterRows} from './source.mjs';
 // Rebuild after Desk submissions merge. The Actions checkout contains only main.
 import {existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {basename} from 'node:path';
@@ -95,7 +96,8 @@ mkdirSync('release',{recursive:true});
 writeFileSync('release/records.csv',rows.map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n');
 writeFileSync('release/records.json',JSON.stringify(records,null,2)+'\n');
 
-function format({unit,value}){
+function format({unit,value,key}){
+  if(key?.endsWith('_bp')) return value.toLocaleString('en-US')+' ('+(value/100).toFixed(2)+'%)';
   if(unit==='count') return value.toLocaleString('en-US');
   if(unit==='cents'||unit==='hundredths'){
     // Do not divide via floating-point dollars. Retain cents for large totals.
@@ -138,10 +140,47 @@ function thumbnail(r){
       repeated:[city,city==='Denver'?'Repeated references':'Repeated groups']
     }
   }[project.theme];
-  const field=Object.keys(captions).map(key=>r.fields.find(f=>f.key===key)).find(Boolean)
+  const highlights=slug==="medicaid-fee-schedule-atlas"?{
+  "d001": [
+    "above",
+    "Above Medicare"
+  ],
+  "d002": [
+    "ratio_bp",
+    "Texas comparable fee",
+    "relative to Medicare"
+  ],
+  "d003": [
+    "gap_cents",
+    "Age band difference"
+  ],
+  "d004": [
+    "adjusted",
+    "DC adjusted matches"
+  ],
+  "d005": [
+    "factor_bp",
+    "Medicare factor"
+  ],
+  "d006": [
+    "volume",
+    "Repeated count"
+  ],
+  "d007": [
+    "state_bp",
+    "Medicaid factor"
+  ],
+  "d008": [
+    "above_codes",
+    "Codes over 100%"
+  ]
+}:null;
+  const [metric,...description]=highlights?.[r.id]??[];
+  const field=r.fields.find(f=>f.key===metric)
+    ??Object.keys(highlights?{}:captions).map(key=>r.fields.find(f=>f.key===key)).find(Boolean)
     ??r.fields.find(f=>typeof f.value==='number')??r.fields[0];
-  const lines=captions[field.key]??[field.label];
-  const exact=format(field);
+  const lines=metric?description:(highlights?null:captions[field.key])??[field.label.replace(/, (?:bp|basis points)$/,'')];
+  const exact=field.key.endsWith('_bp') ? (field.value/100).toFixed(2)+'%' : format(field);
   let display=exact;
   if(field.unit==='cents' && Math.abs(field.value)>=10000000){
     const dollars=Math.abs(field.value)/100;
@@ -173,7 +212,7 @@ function external(url,label){
 function article(r){
   const units=r.fields.some(field=>field.unit==='hundredths');
   return `<article id="${r.id}" tabindex="-1">
-    <div class="byline"><a class="reference" href="#${r.id}">#${r.id}</a>${r.maker?'<span>By '+esc(r.maker)+'</span>':''}
+    <div class="byline"><a class="reference" href="#${r.id}">#${r.id}</a>${r.maker?'<span>By '+esc(r.maker)+(r.maker.includes('lf-records-pilot')?' · Project team':'')+'</span>':''}
     <a class="raw" href="data/${r.id}/data.json">Original JSON ↗</a></div>
     <h2>${esc(r.title)}</h2>
     ${r.finding?'<p class="finding">'+esc(r.finding)+'</p>':''}
@@ -210,6 +249,27 @@ const list=records.length?`<section class="toolbar">
   </div>`:`<section class="empty"><small>0 of ${ids.length} records accepted</small>
     <h2>No accepted records yet</h2><p>The first checked contributions will appear here after they merge. Visit the project board for the open assignments and verification rules.</p>
     <a href="${board}">Explore assignments →</a></section>`;
+function explorer(){
+  if(!existsSync('tools/reader/source.mjs'))return '';
+  const data=sourceTable(slug);
+  const groups=[...new Set(data.rows.map(r=>r.group))];
+  const sources=[...new Map(ids.flatMap(id=>json('tasks/'+id+'.json').sources).map(s=>[s.url,s])).values()];
+  const serialized=JSON.stringify(data).replaceAll('<','\\u003c');
+  return `<details id="lookup"><summary>${esc(data.title)} · ${data.rows.length.toLocaleString('en-US')} source rows<span>${esc(data.summary)}</span></summary>
+    <div class="lookup-tools"><input type="search" id="source-query" aria-label="${esc(data.search)}" placeholder="${esc(data.search)}">
+    <select id="source-group" aria-label="${esc(data.filter)}"><option value="">${esc(data.filter)}</option>${groups.map(x=>'<option>'+esc(x)+'</option>').join('')}</select>
+    <button id="source-reset">Reset</button></div>
+    <p>${esc(data.note)}</p>
+    <div class="scroll" role="region" tabindex="0" aria-label="Source rows">
+    <table aria-label="${esc(data.title)}"><thead><tr>${data.columns.map(k=>'<th scope="col">'+esc(k)+'</th>').join('')}</tr></thead><tbody id="source-body"></tbody></table></div>
+    <div class="lookup-nav"><span role="status" id="source-count"></span><button id="prev-page">Previous</button><button id="next-page">Next</button></div>
+    <p>Source rows are inputs to the assignments. Accepted findings appear below. <a href="${repo}/tree/main/evidence">Download extracts</a> · <a href="${repo}/blob/main/REPRODUCE.md">Methodology</a></p>
+    <p>${sources.map(s=>external(s.url,s.label)).join(' · ')}</p>
+    <noscript>Enable JavaScript for the search or download the extracts above.</noscript>
+    <script type="application/json" id="source-data">${serialized}</script>
+    <script>${filterRows.toString()}\n${sibling('browse.js')}</script></details>`;
+}
+
 const markup=`<!doctype html>
 <html lang="en">
 <head>
@@ -220,7 +280,7 @@ const markup=`<!doctype html>
 <meta property="og:description" content="${esc(project.intro)}">
 <meta property="og:image" content="https://loopfunder.github.io/${slug}/shots/world.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2309654e' d='M0 0h24v24H0z'/%3E%3Cpath d='M7 5v13h11' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
-<style>${sibling('style.css')}</style>
+<style>${sibling('style.css')+sibling('browse.css')}</style>
 </head>
 <body class="${project.theme}">
 <a href="#records" class="skip">Skip to records</a>
@@ -231,9 +291,9 @@ const markup=`<!doctype html>
 <main>
 <div class="hero"><div class="wrap intro">
   <div><small>${project.kicker}</small><h1>${esc(project.title)}</h1><p>${project.intro}</p></div>
-  <div class="illustration" aria-hidden="true">${sibling(project.theme+'.svg')}</div>
+  <div class="illustration" aria-hidden="true">${sibling(existsSync('tools/reader/header.svg')?'header.svg':project.theme+'.svg')}</div>
 </div></div>
-<div class="wrap" id="records">${list}</div>
+<div class="wrap" id="records">${explorer()}${list}</div>
 </main>
 <footer class="wrap">
 <div><b>About this project</b><p>${records.length?'Each accepted contribution gives a reproducible answer to one question. Download the evidence references with the records, or use the project board to contribute.':'Published records will include source links and downloadable data.'}</p>
